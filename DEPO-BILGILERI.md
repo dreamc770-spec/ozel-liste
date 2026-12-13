@@ -153,7 +153,7 @@ Toplam satır: 44 · Aktif: 37 · Duplicate: 7.
 | 22 | DiziLife | [blackhope01/cloudstream-plugins](https://github.com/blackhope01/cloudstream-plugins) | [dizi73.life](https://dizi73.life) | 2 | 2026-09-07 | 2026-09-07 | Aktif |  |
 | 23 | Dizilla | [Jung1330/StreamTest](https://github.com/Jung1330/StreamTest) | [dizilla.la](https://dizilla.la) | 5 | 2026-11-29 | 2026-11-29 | Duplicate |  |
 | 24 | Dizilla | [baristomruk-max/BTVault](https://github.com/baristomruk-max/BTVault) | [dizilla.la](https://dizilla.la) | 18 | 2026-12-05 | 2026-12-05 | Duplicate |  |
-| 25 | Dizilla | [feroxx/Kekik-cloudstream](https://github.com/feroxx/Kekik-cloudstream) | [dizilla.now](https://dizilla.now) | 99 | 2026-12-12 | 2026-12-12 | Aktif |  |
+| 25 | Dizilla | [feroxx/Kekik-cloudstream](https://github.com/feroxx/Kekik-cloudstream) | [dizilla.now](https://dizilla.now) | 100 | 2026-12-12 | 2026-12-12 | Aktif |  |
 | 26 | Dizilla | [lepotane/MRC-builds](https://github.com/lepotane/MRC-builds) | [dizilla.club](https://dizilla.club) | 12 | 2026-11-19 | 2026-11-19 | Duplicate |  |
 | 27 | Dizimag | [Jung1330/StreamTest](https://github.com/Jung1330/StreamTest) | [ddizimag2.icu](https://ddizimag2.icu) | 4 | 2026-11-29 | 2026-11-29 | Duplicate |  |
 | 28 | DiziMag | [baristomruk-max/BTVault](https://github.com/baristomruk-max/BTVault) | [dizimag.onl](https://dizimag.onl) | 4 | 2026-12-05 | 2026-12-05 | Aktif |  |
@@ -161,10 +161,10 @@ Toplam satır: 44 · Aktif: 37 · Duplicate: 7.
 | 30 | DiziMom | [feroxx/Kekik-cloudstream](https://github.com/feroxx/Kekik-cloudstream) | [dizimom.plus](https://dizimom.plus) | 64 | 2026-12-12 | 2026-12-12 | Aktif |  |
 | 31 | DiziMom | [lepotane/MRC-builds](https://github.com/lepotane/MRC-builds) | [dizimom.wiki](https://dizimom.wiki) | 14 | 2026-11-15 | 2026-11-15 | Duplicate |  |
 | 32 | Dizipal | [Jung1330/StreamTest](https://github.com/Jung1330/StreamTest) | [ddizipal.live](https://ddizipal.live) | 3 | 2026-11-29 | 2026-11-29 | Duplicate |  |
-| 33 | DiziPal | [feroxx/Kekik-cloudstream](https://github.com/feroxx/Kekik-cloudstream) | [dizipal1563.com](https://dizipal1563.com) | 131 | 2026-12-12 | 2026-12-12 | Aktif |  |
+| 33 | DiziPal | [feroxx/Kekik-cloudstream](https://github.com/feroxx/Kekik-cloudstream) | [dizipal1563.com](https://dizipal1563.com) | 132 | 2026-12-12 | 2026-12-12 | Aktif |  |
 | 34 | DiziPal | [lepotane/MRC-builds](https://github.com/lepotane/MRC-builds) | [dizipal2142.com](https://dizipal2142.com) | 15 | 2026-11-19 | 2026-11-19 | Duplicate |  |
 | 35 | DiziPal2 | [lepotane/MRC-builds](https://github.com/lepotane/MRC-builds) | [dizipal2142.com](https://dizipal2142.com) | 9 | 2026-11-19 | 2026-11-19 | Aktif |  |
-| 36 | DiziPalOriginal | [feroxx/Kekik-cloudstream](https://github.com/feroxx/Kekik-cloudstream) | [chessplyimages.cfd](https://chessplyimages.cfd) | 117 | 2026-12-12 | 2026-12-12 | Aktif |  |
+| 36 | DiziPalOriginal | [feroxx/Kekik-cloudstream](https://github.com/feroxx/Kekik-cloudstream) | [chessplyimages.cfd](https://chessplyimages.cfd) | 118 | 2026-12-12 | 2026-12-12 | Aktif |  |
 | 37 | DiziPalOrijinal | [lepotane/MRC-builds](https://github.com/lepotane/MRC-builds) | [dizipal1581.com](https://dizipal1581.com) | 18 | 2026-11-19 | 2026-11-19 | Aktif |  |
 | 38 | Dizipod | [baristomruk-max/BTVault](https://github.com/baristomruk-max/BTVault) | [dizipod.com](https://dizipod.com) | 4 | 2026-12-05 | 2026-12-05 | Duplicate |  |
 | 39 | DiziPod | [feroxx/Kekik-cloudstream](https://github.com/feroxx/Kekik-cloudstream) | [dizipod.com](https://dizipod.com) | 4 | 2026-12-12 | 2026-12-12 | Aktif |  |
@@ -193,7 +193,7 @@ Toplam satır: 44 · Aktif: 37 · Duplicate: 7.
 | 62 | FullHDFilmizlesene | [lepotane/MRC-builds](https://github.com/lepotane/MRC-builds) | [fullhdfilmizlesene.now](https://fullhdfilmizlesene.now) | 7 | 2026-11-15 | 2026-11-15 | Duplicate |  |
 | 63 | Hdfilmcehennemi | [Jung1330/StreamTest](https://github.com/Jung1330/StreamTest) | [hdfilmcehennemi.nl](https://hdfilmcehennemi.nl) | 10 | 2026-11-29 | 2026-11-29 | Duplicate |  |
 | 64 | HDFilmCehennemi | [baristomruk-max/BTVault](https://github.com/baristomruk-max/BTVault) | [hdfilmcehennemi.land](https://hdfilmcehennemi.land) | 3 | 2026-12-05 | 2026-12-05 | Duplicate |  |
-| 65 | HDFilmCehennemi | [feroxx/Kekik-cloudstream](https://github.com/feroxx/Kekik-cloudstream) | [hdfilmcehennemi.com](https://hdfilmcehennemi.com) | 60 | 2026-12-12 | 2026-12-12 | Aktif |  |
+| 65 | HDFilmCehennemi | [feroxx/Kekik-cloudstream](https://github.com/feroxx/Kekik-cloudstream) | [hdfilmcehennemi.com](https://hdfilmcehennemi.com) | 61 | 2026-12-12 | 2026-12-12 | Aktif |  |
 | 66 | HDFilmCehennemi | [lepotane/MRC-builds](https://github.com/lepotane/MRC-builds) | [hdfilmcehennemi.nl](https://hdfilmcehennemi.nl) | 10 | 2026-11-19 | 2026-11-19 | Duplicate |  |
 | 67 | HDFilmCehennemi2 | [baristomruk-max/BTVault](https://github.com/baristomruk-max/BTVault) | [hdfilmcehennemi2.biz](https://hdfilmcehennemi2.biz) | 6 | 2026-12-05 | 2026-12-05 | Aktif |  |
 | 68 | HdFilmCehennemi2 | [lepotane/MRC-builds](https://github.com/lepotane/MRC-builds) | [hdfilmcehennemi2.biz](https://hdfilmcehennemi2.biz) | 6 | 2026-11-15 | 2026-11-15 | Duplicate |  |
@@ -215,7 +215,7 @@ Toplam satır: 44 · Aktif: 37 · Duplicate: 7.
 | 84 | Myasiantv | [Jung1330/StreamTest](https://github.com/Jung1330/StreamTest) | [myasiantv.here](https://myasiantv.here) | 3 | 2026-12-06 | 2026-12-06 | Aktif |  |
 | 85 | powerDizi | [baristomruk-max/BTVault](https://github.com/baristomruk-max/BTVault) | [power](https://power) | 2 | 2026-12-05 | 2026-12-05 | Aktif |  |
 | 86 | powerSinema | [baristomruk-max/BTVault](https://github.com/baristomruk-max/BTVault) | [power](https://power) | 2 | 2026-12-05 | 2026-12-05 | Aktif |  |
-| 87 | SelcukFlix | [feroxx/Kekik-cloudstream](https://github.com/feroxx/Kekik-cloudstream) | [selcukflix.co](https://selcukflix.co) | 5 | 2026-12-12 | 2026-12-12 | Aktif |  |
+| 87 | SelcukFlix | [feroxx/Kekik-cloudstream](https://github.com/feroxx/Kekik-cloudstream) | [selcukflix.co](https://selcukflix.co) | 6 | 2026-12-12 | 2026-12-12 | Aktif |  |
 | 88 | SelcukFlix | [lepotane/MRC-builds](https://github.com/lepotane/MRC-builds) | [selcukflix.com](https://selcukflix.com) | 9 | 2026-11-15 | 2026-11-15 | Duplicate |  |
 | 89 | SetFilmIzle | [feroxx/Kekik-cloudstream](https://github.com/feroxx/Kekik-cloudstream) | [setfilmizle.uk](https://setfilmizle.uk) | 32 | 2026-12-12 | 2026-12-12 | Aktif |  |
 | 90 | SetFilmIzle | [lepotane/MRC-builds](https://github.com/lepotane/MRC-builds) | [setfilmizle.uk](https://setfilmizle.uk) | 7 | 2026-11-15 | 2026-11-15 | Duplicate |  |
