@@ -161,7 +161,7 @@ Toplam satır: 44 · Aktif: 37 · Duplicate: 7.
 | 30 | DiziMom | [feroxx/Kekik-cloudstream](https://github.com/feroxx/Kekik-cloudstream) | [dizimom.plus](https://dizimom.plus) | 64 | 2026-12-17 | 2026-12-17 | Aktif |  |
 | 31 | DiziMom | [lepotane/MRC-builds](https://github.com/lepotane/MRC-builds) | [dizimom.wiki](https://dizimom.wiki) | 14 | 2026-11-15 | 2026-11-15 | Duplicate |  |
 | 32 | Dizipal | [Jung1330/StreamTest](https://github.com/Jung1330/StreamTest) | [ddizipal.live](https://ddizipal.live) | 3 | 2026-11-29 | 2026-11-29 | Duplicate |  |
-| 33 | DiziPal | [feroxx/Kekik-cloudstream](https://github.com/feroxx/Kekik-cloudstream) | [dizipal1563.com](https://dizipal1563.com) | 134 | 2026-12-17 | 2026-12-17 | Aktif |  |
+| 33 | DiziPal | [feroxx/Kekik-cloudstream](https://github.com/feroxx/Kekik-cloudstream) | [dizipal1563.com](https://dizipal1563.com) | 135 | 2026-12-17 | 2026-12-17 | Aktif |  |
 | 34 | DiziPal | [lepotane/MRC-builds](https://github.com/lepotane/MRC-builds) | [dizipal2142.com](https://dizipal2142.com) | 15 | 2026-11-19 | 2026-11-19 | Duplicate |  |
 | 35 | DiziPal2 | [lepotane/MRC-builds](https://github.com/lepotane/MRC-builds) | [dizipal2142.com](https://dizipal2142.com) | 9 | 2026-11-19 | 2026-11-19 | Aktif |  |
 | 36 | DiziPalOriginal | [feroxx/Kekik-cloudstream](https://github.com/feroxx/Kekik-cloudstream) | [chessplyimages.cfd](https://chessplyimages.cfd) | 118 | 2026-12-17 | 2026-12-17 | Aktif |  |
@@ -228,7 +228,7 @@ Toplam satır: 44 · Aktif: 37 · Duplicate: 7.
 | 97 | SinemaCX | [feroxx/Kekik-cloudstream](https://github.com/feroxx/Kekik-cloudstream) | [sinema.cx](https://sinema.cx) | 26 | 2026-12-17 | 2026-12-17 | Aktif |  |
 | 98 | Sinewix | [feroxx/Kekik-cloudstream](https://github.com/feroxx/Kekik-cloudstream) | [sinewix.site](https://sinewix.site) | 5 | 2026-12-17 | 2026-12-17 | Aktif |  |
 | 99 | Sinezy | [lepotane/MRC-builds](https://github.com/lepotane/MRC-builds) | [sinezy.to](https://sinezy.to) | 9 | 2026-11-15 | 2026-11-15 | Aktif |  |
-| 100 | Streamed | [Kraptor123/Cs-Karma](https://github.com/Kraptor123/Cs-Karma) | [streamed.pk](https://streamed.pk) | 31 | 2026-11-30 | 2026-11-30 | Aktif |  |
+| 100 | Streamed | [Kraptor123/Cs-Karma](https://github.com/Kraptor123/Cs-Karma) | [streamed.pk](https://streamed.pk) | 31 | 2026-12-17 | 2026-12-17 | Aktif |  |
 | 101 | Tabii | [altigenay/cloudstream-eklentiler](https://github.com/altigenay/cloudstream-eklentiler) | [cms-tabii-public-image.tabii.com](https://cms-tabii-public-image.tabii.com) | 1 | 2026-11-29 | 2026-11-29 | Aktif |  |
 | 102 | TvDiziler | [lepotane/MRC-builds](https://github.com/lepotane/MRC-builds) | [tvdiziler.tv](https://tvdiziler.tv) | 7 | 2026-11-15 | 2026-11-15 | Aktif |  |
 | 103 | UltraFilmizle | [lepotane/MRC-builds](https://github.com/lepotane/MRC-builds) | [ufilmizle.com](https://ufilmizle.com) | 15 | 2026-11-15 | 2026-11-15 | Aktif |  |
