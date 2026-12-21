@@ -367,10 +367,10 @@
   },
   {
     "iconUrl": "https://dizipal1563.com/assets/favicon/favicon-32x32.png?v=3",
-    "fileHash": "sha256-b4fbb1f805c431d28e6b64858d19ea14ac8cb3e0855db70c9e7a68b2e4f76dd5",
+    "fileHash": "sha256-39ac8f967c881433d6e1addca5b60367e3ed065c07c24bbe5209a033aa0e6f23",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/feroxx/Kekik-cloudstream",
-    "fileSize": 41403,
+    "fileSize": 41401,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -381,7 +381,7 @@
       "TvSeries",
       "Movie"
     ],
-    "version": 135,
+    "version": 136,
     "internalName": "DiziPal",
     "description": "en yeni dizileri güvenli ve hızlı şekilde sunar.",
     "url": "https://raw.githubusercontent.com/feroxx/Kekik-cloudstream/builds/DiziPal.cs3",
@@ -745,7 +745,7 @@
   {
     "url": "https://raw.githubusercontent.com/feroxx/Kekik-cloudstream/builds/HDFilmCehennemi.cs3",
     "status": 1,
-    "version": 62,
+    "version": 63,
     "name": "HDFilmCehennemi",
     "internalName": "HDFilmCehennemi",
     "authors": [
@@ -753,7 +753,7 @@
       "keyiflerolsun"
     ],
     "description": "Türkiye'nin en hızlı hd film izleme sitesi",
-    "fileSize": 142028,
+    "fileSize": 142026,
     "repositoryUrl": "https://github.com/feroxx/Kekik-cloudstream",
     "language": "tr",
     "tvTypes": [
@@ -762,7 +762,7 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=hdfilmcehennemi.com&sz=128",
     "apiVersion": 1,
-    "fileHash": "sha256-0ad9998e091c658319a5834c8d826aba92503f42e5b38eb72db6f127fad52b90"
+    "fileHash": "sha256-e81cb2527870d8c9c9c7010dcb82fec7b4758a736d94b89e879082c07334f030"
   },
   {
     "url": "https://raw.githubusercontent.com/baristomruk-max/BTVault/builds/HDFilmCehennemi2.cs3",
