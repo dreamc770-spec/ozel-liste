@@ -367,7 +367,7 @@
   },
   {
     "iconUrl": "https://dizipal1563.com/assets/favicon/favicon-32x32.png?v=3",
-    "fileHash": "sha256-39ac8f967c881433d6e1addca5b60367e3ed065c07c24bbe5209a033aa0e6f23",
+    "fileHash": "sha256-8599cf00e32a7bc16adf292911941607a8ae3e3bf98dcba98a84438d9fd11574",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/feroxx/Kekik-cloudstream",
     "fileSize": 41401,
@@ -381,7 +381,7 @@
       "TvSeries",
       "Movie"
     ],
-    "version": 136,
+    "version": 137,
     "internalName": "DiziPal",
     "description": "en yeni dizileri güvenli ve hızlı şekilde sunar.",
     "url": "https://raw.githubusercontent.com/feroxx/Kekik-cloudstream/builds/DiziPal.cs3",
