@@ -228,7 +228,7 @@ Toplam satır: 44 · Aktif: 37 · Duplicate: 7.
 | 97 | SinemaCX | [feroxx/Kekik-cloudstream](https://github.com/feroxx/Kekik-cloudstream) | [sinema.cx](https://sinema.cx) | 26 | 2026-12-23 | 2026-12-23 | Aktif |  |
 | 98 | Sinewix | [feroxx/Kekik-cloudstream](https://github.com/feroxx/Kekik-cloudstream) | [sinewix.site](https://sinewix.site) | 5 | 2026-12-23 | 2026-12-23 | Aktif |  |
 | 99 | Sinezy | [lepotane/MRC-builds](https://github.com/lepotane/MRC-builds) | [sinezy.to](https://sinezy.to) | 9 | 2026-11-15 | 2026-11-15 | Aktif |  |
-| 100 | Streamed | [Kraptor123/Cs-Karma](https://github.com/Kraptor123/Cs-Karma) | [streamed.pk](https://streamed.pk) | 31 | 2026-12-17 | 2026-12-17 | Aktif |  |
+| 100 | Streamed | [Kraptor123/Cs-Karma](https://github.com/Kraptor123/Cs-Karma) | [streamed.pk](https://streamed.pk) | 31 | 2026-12-24 | 2026-12-24 | Aktif |  |
 | 101 | Tabii | [altigenay/cloudstream-eklentiler](https://github.com/altigenay/cloudstream-eklentiler) | [cms-tabii-public-image.tabii.com](https://cms-tabii-public-image.tabii.com) | 1 | 2026-11-29 | 2026-11-29 | Aktif |  |
 | 102 | TvDiziler | [lepotane/MRC-builds](https://github.com/lepotane/MRC-builds) | [tvdiziler.tv](https://tvdiziler.tv) | 7 | 2026-11-15 | 2026-11-15 | Aktif |  |
 | 103 | UltraFilmizle | [lepotane/MRC-builds](https://github.com/lepotane/MRC-builds) | [ufilmizle.com](https://ufilmizle.com) | 15 | 2026-11-15 | 2026-11-15 | Aktif |  |
