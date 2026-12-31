@@ -67,32 +67,32 @@
     "fileHash": "sha256-729fc884828d4b8792b31c6c197b44771c1a6343b868985a588d560993641de4"
   },
   {
-    "url": "https://raw.githubusercontent.com/feroxx/Kekik-cloudstream/builds/CanliTV.cs3",
+    "url": "https://raw.githubusercontent.com/baristomruk-max/BTVault/builds/CanliTV.cs3",
     "status": 1,
-    "version": 10,
+    "version": 6,
     "name": "CanliTV",
     "internalName": "CanliTV",
     "authors": [
-      "Adippe",
+      "BTcozum",
       "keyiflerolsun"
     ],
-    "description": "Canlı TV",
-    "fileSize": 20480,
-    "repositoryUrl": "https://github.com/feroxx/Kekik-cloudstream",
+    "description": "Canli TV - iptv-org TR kanal listesi",
+    "fileSize": 20512,
+    "repositoryUrl": "https://github.com/baristomruk-max/BTVault",
     "language": "tr",
     "tvTypes": [
       "Live"
     ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=tr.canlitv.team&sz=128",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=iptv-org.github.io&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-d4e8de61fd99275ecda7a2c1a53da5b1643cfa42e8f6bba0c32383b722de14db"
+    "fileHash": "sha256-0d95ea6ae4ccc97a711998bc523c7d25e3ffa673abdc4554b86d6228ff7764c1"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/Emre-Kahveci/CloudStreamHub/main/assets/icon.png",
-    "fileHash": "sha256-06fdbc4968a97fb114a28988e1754b0cb73915f968d7f3aab21975c25b6b7508",
+    "fileHash": "sha256-4cd845f8fa5739d8d6031db9329bc49df457f8e7a42e3630835006f3a8f2b219",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/Emre-Kahveci/CloudStreamHub",
-    "fileSize": 479832,
+    "fileSize": 367017,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -107,31 +107,31 @@
       "Cartoon",
       "Documentary"
     ],
-    "version": 42,
+    "version": 47,
     "internalName": "CloudStreamHub",
     "description": "CloudStreamHub Aggregator - TMDB Keşif & CloudStream Sağlayıcılarını Birleştiren Eklenti",
     "url": "https://raw.githubusercontent.com/Emre-Kahveci/CloudStreamHub/builds/CloudStreamHub.cs3",
     "name": "CloudStreamHub"
   },
   {
-    "url": "https://raw.githubusercontent.com/feroxx/Kekik-cloudstream/builds/Ddizi.cs3",
+    "url": "https://raw.githubusercontent.com/baristomruk-max/BTVault/builds/DDizi.cs3",
     "status": 1,
-    "version": 24,
-    "name": "Ddizi",
-    "internalName": "Ddizi",
+    "version": 3,
+    "name": "DDizi",
+    "internalName": "DDizi",
     "authors": [
-      "keyiflerolsun"
+      "BTcozum"
     ],
-    "description": "DDizi.im için Cloudstream eklentisi",
-    "fileSize": 20108,
-    "repositoryUrl": "https://github.com/feroxx/Kekik-cloudstream",
+    "description": "DDizi - Yabanci dizi izle",
+    "fileSize": 17441,
+    "repositoryUrl": "https://github.com/baristomruk-max/BTVault",
     "language": "tr",
     "tvTypes": [
       "TvSeries"
     ],
-    "iconUrl": "https://www.ddizi.im/favicon.ico",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=ddizi.tel&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-ebd3f272f1de40cafa4a4374d8fcf1fbc49387c8d2c103f29d2f14a860616897"
+    "fileHash": "sha256-2ce6902206c1a65193a9e8e03e773f61365cd40bf0d9ff1fe63c438466a9dfee"
   },
   {
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/DiziBal.cs3",
@@ -178,24 +178,24 @@
     "fileHash": "sha256-a82cafede9a753e21e541cc3eb4de581e23be4eadd68fd8fd695698624629468"
   },
   {
-    "url": "https://raw.githubusercontent.com/feroxx/Kekik-cloudstream/builds/DiziBox.cs3",
+    "url": "https://raw.githubusercontent.com/baristomruk-max/BTVault/builds/DiziBox.cs3",
     "status": 1,
-    "version": 26,
+    "version": 4,
     "name": "DiziBox",
     "internalName": "DiziBox",
     "authors": [
-      "keyiflerolsun"
+      "BTcozum"
     ],
-    "description": "Yabancı Dizi izle, Tüm yabancı dizilerin yeni ve eski sezonlarını full hd izleyebileceğiniz elit site.",
-    "fileSize": 31433,
-    "repositoryUrl": "https://github.com/feroxx/Kekik-cloudstream",
+    "description": "DiziBox - Yabanci dizileri full hd izleyebileceginiz elit site. DIKKAT: site VPN/sunucu IP adreslerini engelliyor (Cloudflare 1000s -> 500 ERROR), normal ev/mobil interneti olmadan acilmaz.",
+    "fileSize": 22762,
+    "repositoryUrl": "https://github.com/baristomruk-max/BTVault",
     "language": "tr",
     "tvTypes": [
       "TvSeries"
     ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=www.dizibox.live&sz=128",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=www.dizibox.live&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-d303d6973d0a26160e777c14048769196de0801a229393a5c5270a75654b09cc"
+    "fileHash": "sha256-e65017242f4149ccd9a86ed08cdcd1095e0bb3d41916d7728d1bb8ecd9d005ad"
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=dizican.cc&sz=%size%",
@@ -222,28 +222,6 @@
     "name": "Dizican"
   },
   {
-    "iconUrl": "https://www.google.com/s2/favicons?sz=128&domain=dizigecesi.com",
-    "fileHash": "sha256-fff4543f416cb9eddfb918c118a47cb204a782b086f73071234d8a135f5ca390",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/Emre-Kahveci/CloudStreamHub",
-    "fileSize": 148481,
-    "status": 1,
-    "language": "tr",
-    "authors": [
-      "CloudStreamTR",
-      "kraptor"
-    ],
-    "tvTypes": [
-      "TvSeries",
-      "Movie"
-    ],
-    "version": 20,
-    "internalName": "Dizigecesi",
-    "description": "Dizigecesi - Yabancı Dizi ve Film İzle",
-    "url": "https://raw.githubusercontent.com/Emre-Kahveci/CloudStreamHub/builds/Dizigecesi.cs3",
-    "name": "Dizigecesi"
-  },
-  {
     "url": "https://raw.githubusercontent.com/baristomruk-max/BTVault/builds/DiziGom.cs3",
     "status": 1,
     "version": 3,
@@ -265,10 +243,10 @@
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?sz=128&domain=diziizle.you",
-    "fileHash": "sha256-92ffad3dbc54d3734d842ffc4fa60ba38d8e4cc3cfc1bb0fd70ee6579975a3de",
+    "fileHash": "sha256-4380bc6d22287a056d3d9d313126cbcc15c8d85bf08999e2d38b7122e1fb7d49",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/Emre-Kahveci/CloudStreamHub",
-    "fileSize": 150995,
+    "fileSize": 168227,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -277,7 +255,7 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 6,
+    "version": 10,
     "internalName": "DiziIzle",
     "description": "Diziİzle Türk dizileri ve tam bölümleri",
     "url": "https://raw.githubusercontent.com/Emre-Kahveci/CloudStreamHub/builds/DiziIzle.cs3",
@@ -305,24 +283,25 @@
     "fileHash": "sha256-70a7307e640f4b21023d84f7f4e9ad64b24aeacdf3c670ab83a6139621e365e2"
   },
   {
-    "url": "https://raw.githubusercontent.com/feroxx/Kekik-cloudstream/builds/Dizilla.cs3",
+    "url": "https://raw.githubusercontent.com/baristomruk-max/BTVault/builds/Dizilla.cs3",
     "status": 1,
-    "version": 100,
+    "version": 19,
     "name": "Dizilla",
     "internalName": "Dizilla",
     "authors": [
+      "BTcozum",
       "keyiflerolsun"
     ],
     "description": "Dizilla tüm yabancı dizileri ücretsiz olarak Türkçe Dublaj ve altyazılı seçenekleri ile 1080P kalite izleyebileceğiniz yeni nesil yabancı dizi izleme siteniz.",
-    "fileSize": 44448,
-    "repositoryUrl": "https://github.com/feroxx/Kekik-cloudstream",
+    "fileSize": 30921,
+    "repositoryUrl": "https://github.com/baristomruk-max/BTVault",
     "language": "tr",
     "tvTypes": [
       "TvSeries"
     ],
-    "iconUrl": "https://dizilla.now/favicon.ico",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=dizilla.la&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-8c6dc593cde0ead736ced3c8c7ae81d980f52d8ad426d50545a6dd46b48652ba"
+    "fileHash": "sha256-a584230b165014e95d704d680896156098fcb8ae7b681c42bc86efecde9fce5a"
   },
   {
     "url": "https://raw.githubusercontent.com/baristomruk-max/BTVault/builds/DiziMag.cs3",
@@ -389,10 +368,10 @@
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=https://dizipal2135.com&sz=128",
-    "fileHash": "sha256-93c42668080b27a0c6b4d03d92022fd1a3aad0c2a1411b8c1ab4e7f6a7a6b19c",
+    "fileHash": "sha256-cf7f6d92fd5d2530eab4e3c54f04a70e07da0288ff00cd0dc3a6c2cf1ea6d94f",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/lepotane/MRC-builds",
-    "fileSize": 40969,
+    "fileSize": 41762,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -402,7 +381,7 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 9,
+    "version": 10,
     "internalName": "DiziPal2",
     "description": "DiziPal2 - En yeni yabancı dizi ve filmler için hızlı erişim.",
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/DiziPal2.cs3",
@@ -433,14 +412,14 @@
   {
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/DiziPalOrijinal.cs3",
     "status": 1,
-    "version": 18,
+    "version": 19,
     "name": "DiziPalOrijinal",
     "internalName": "DiziPalOrijinal",
     "authors": [
       "MRC"
     ],
     "description": "DiziPal Orijinal - Güncel dizi ve film arşivi.",
-    "fileSize": 61600,
+    "fileSize": 67953,
     "repositoryUrl": "https://github.com/lepotane/MRC-builds",
     "language": "tr",
     "tvTypes": [
@@ -448,28 +427,28 @@
     ],
     "iconUrl": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://dizipal1581.com&size=128",
     "apiVersion": 1,
-    "fileHash": "sha256-aca5e7619390e022eba61aab59de28fa848e3975814522c900c84ef94af28c8f"
+    "fileHash": "sha256-c49231483409673d51274b54331519a72217f3ce782f4cced5f89784b13197c0"
   },
   {
-    "url": "https://raw.githubusercontent.com/feroxx/Kekik-cloudstream/builds/DiziPod.cs3",
+    "url": "https://raw.githubusercontent.com/baristomruk-max/BTVault/builds/Dizipod.cs3",
     "status": 1,
     "version": 4,
-    "name": "DiziPod",
-    "internalName": "DiziPod",
+    "name": "Dizipod",
+    "internalName": "Dizipod",
     "authors": [
-      "patr0n"
+      "BTcozum"
     ],
-    "description": "Yabancı dizi ve film izleme platformu. Altyazılı yabancı dizi ve film izle.",
-    "fileSize": 25415,
-    "repositoryUrl": "https://github.com/feroxx/Kekik-cloudstream",
+    "description": "Dizipod - Yabanci dizi ve film izle (Turkce altyazili)",
+    "fileSize": 20366,
+    "repositoryUrl": "https://github.com/baristomruk-max/BTVault",
     "language": "tr",
     "tvTypes": [
       "TvSeries",
       "Movie"
     ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=dizipod.com&sz=128",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=dizipod.com&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-2e2eb819e257fca9de853e1a11160b6e18bbba1f3e8530bb67ab45482b918941"
+    "fileHash": "sha256-42b2af95cae159b246cd58b92c6a0bad9c639270611f43e97107b976567f7def"
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=diziroll.club&sz=%size%",
@@ -536,24 +515,25 @@
     "fileHash": "sha256-9dacc67b13830d30c0412b4430b1bf8476cd7ca98e02fe848cc3818c7982f0aa"
   },
   {
-    "url": "https://raw.githubusercontent.com/feroxx/Kekik-cloudstream/builds/DiziYou.cs3",
+    "url": "https://raw.githubusercontent.com/baristomruk-max/BTVault/builds/DiziYou.cs3",
     "status": 1,
-    "version": 26,
+    "version": 10,
     "name": "DiziYou",
     "internalName": "DiziYou",
     "authors": [
+      "BTcozum",
       "keyiflerolsun"
     ],
     "description": "Diziyou en kaliteli Türkçe dublaj ve altyazılı yabancı dizi izleme sitesidir. Güncel ve efsanevi dizileri 1080p Full HD kalitede izlemek için hemen tıkla!",
-    "fileSize": 15974,
-    "repositoryUrl": "https://github.com/feroxx/Kekik-cloudstream",
+    "fileSize": 15510,
+    "repositoryUrl": "https://github.com/baristomruk-max/BTVault",
     "language": "tr",
     "tvTypes": [
       "TvSeries"
     ],
-    "iconUrl": "https://cdn.diziyou.one/wp-content/uploads/2020/04/diziyou-favicon.png",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=www.diziyou.co&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-5259d2d3443e93a0639c0407fc91c20f71cbad757408acaf31b4faf5ee8bab5b"
+    "fileHash": "sha256-45a9afa4139e495159172dcfb6738e0fcba82ecb90354d016cbdb9676975a630"
   },
   {
     "url": "https://raw.githubusercontent.com/baristomruk-max/BTVault/builds/DMax.cs3",
@@ -643,14 +623,14 @@
   {
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/FilmIzyon.cs3",
     "status": 1,
-    "version": 9,
+    "version": 10,
     "name": "FilmIzyon",
     "internalName": "FilmIzyon",
     "authors": [
       "MRC"
     ],
     "description": "Filmİzyon - Yerli ve yabancı ödüllü filmler Türkçe dublaj ve altyazılı.",
-    "fileSize": 36022,
+    "fileSize": 36709,
     "repositoryUrl": "https://github.com/lepotane/MRC-builds",
     "language": "tr",
     "tvTypes": [
@@ -658,48 +638,48 @@
     ],
     "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.filmizyon.com/&size=64",
     "apiVersion": 1,
-    "fileHash": "sha256-6b9ecd621c0891a0d8830ade3aa4d85dcbba83f137bfd3a7b4906373acd0c2ec"
+    "fileHash": "sha256-2d224a0dafd6a02606ad7b84450f9c2e1dab7e4cd7b8cf7ac3e2c0b441cf0ad5"
   },
   {
-    "url": "https://raw.githubusercontent.com/feroxx/Kekik-cloudstream/builds/FilmMakinesi.cs3",
+    "url": "https://raw.githubusercontent.com/baristomruk-max/BTVault/builds/FilmMakinesi.cs3",
     "status": 1,
-    "version": 59,
+    "version": 3,
     "name": "FilmMakinesi",
     "internalName": "FilmMakinesi",
     "authors": [
-      "keyiflerolsun",
-      "usdogu"
+      "BTcozum"
     ],
-    "description": "Film Makinesi, en yeni ve en güncel filmleri sitemizde full HD kalite farkı ile izleyebilirsiniz. HD film izle denildiğinde akla gelen en kaliteli film izleme sitesi.",
-    "fileSize": 34650,
-    "repositoryUrl": "https://github.com/feroxx/Kekik-cloudstream",
+    "description": "Film Makinesi - En güncel filmleri full HD kalitede izleyin",
+    "fileSize": 25455,
+    "repositoryUrl": "https://github.com/baristomruk-max/BTVault",
     "language": "tr",
     "tvTypes": [
       "Movie"
     ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=filmmakinesi.film&sz=128",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=filmmakinesi.to&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-86bcfee991daeb8a8cb179c8d16b92ce01ee470692f210970f957e99fd0dc86a"
+    "fileHash": "sha256-6d18ea79e240e902837c76fa17dbb309f64fd01a08e13382ca870ba6d16c7a28"
   },
   {
-    "url": "https://raw.githubusercontent.com/feroxx/Kekik-cloudstream/builds/FilmModu.cs3",
+    "url": "https://raw.githubusercontent.com/baristomruk-max/BTVault/builds/FilmModu.cs3",
     "status": 1,
-    "version": 19,
+    "version": 10,
     "name": "FilmModu",
     "internalName": "FilmModu",
     "authors": [
+      "BTcozum",
       "keyiflerolsun"
     ],
     "description": "Film modun geldiyse yüksek kalitede en yeni filmleri izle, 1080p izleyebileceğiniz reklamsiz film sitesi.",
-    "fileSize": 16496,
-    "repositoryUrl": "https://github.com/feroxx/Kekik-cloudstream",
+    "fileSize": 16189,
+    "repositoryUrl": "https://github.com/baristomruk-max/BTVault",
     "language": "tr",
     "tvTypes": [
       "Movie"
     ],
-    "iconUrl": "https://www.filmmodu.one/icon/favicon.ico",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=www.filmmodu17.com&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-3150a6212f052ad843a8b9e67d65c82b35078f502bb9f5032b1af808d87b862e"
+    "fileHash": "sha256-83b2809ba3d7a6b21fa779302305494b0d8248013235f711570b1a6ad9253490"
   },
   {
     "url": "https://raw.githubusercontent.com/feroxx/Kekik-cloudstream/builds/FullHDFilm.cs3",
@@ -723,46 +703,45 @@
     "fileHash": "sha256-83de6f5e436bc671aef7925683ffa870a8f8264513d032e23e64b2d0d59515a4"
   },
   {
-    "iconUrl": "https://www.google.com/s2/favicons?domain=www.fullhdfilmizlesene.de&sz=128",
-    "fileHash": "sha256-45f64573ddab3b6a2bd2df899dc095a82a6d3ccf3c3bc10e619ba8466fee7e5b",
+    "iconUrl": "https://www.google.com/s2/favicons?sz=128&domain=fullhdfilmizlesene.now",
+    "fileHash": "sha256-739a837ca2467e24aeb5a94dca9cf0a512897ae3a07847b82b800cfd9b8d533f",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/feroxx/Kekik-cloudstream",
-    "fileSize": 40680,
+    "repositoryUrl": "https://github.com/Emre-Kahveci/CloudStreamHub",
+    "fileSize": 169307,
     "status": 1,
     "language": "tr",
     "authors": [
-      "keyiflerolsun"
+      "CloudStreamTR"
     ],
     "tvTypes": [
       "Movie"
     ],
-    "version": 35,
+    "version": 24,
     "internalName": "FullHDFilmizlesene",
-    "description": "Sinema zevkini evinize kadar getirdik. Türkiye'nin lider Film sitesinde, en yeni filmleri Full HD izleyin.",
-    "url": "https://raw.githubusercontent.com/feroxx/Kekik-cloudstream/builds/FullHDFilmizlesene.cs3",
+    "description": "FullHDFilmizlesene - Güncel Full HD yerli ve yabancı filmler",
+    "url": "https://raw.githubusercontent.com/Emre-Kahveci/CloudStreamHub/builds/FullHDFilmizlesene.cs3",
     "name": "FullHDFilmizlesene"
   },
   {
-    "url": "https://raw.githubusercontent.com/feroxx/Kekik-cloudstream/builds/HDFilmCehennemi.cs3",
+    "url": "https://raw.githubusercontent.com/baristomruk-max/BTVault/builds/HDFilmCehennemi.cs3",
     "status": 1,
-    "version": 63,
+    "version": 3,
     "name": "HDFilmCehennemi",
     "internalName": "HDFilmCehennemi",
     "authors": [
-      "hexated",
-      "keyiflerolsun"
+      "BTcozum"
     ],
-    "description": "Türkiye'nin en hızlı hd film izleme sitesi",
-    "fileSize": 142026,
-    "repositoryUrl": "https://github.com/feroxx/Kekik-cloudstream",
+    "description": "HDFilmCehennemi - Full HD film ve dizi (hdfilmcehennemi.land)",
+    "fileSize": 14664,
+    "repositoryUrl": "https://github.com/baristomruk-max/BTVault",
     "language": "tr",
     "tvTypes": [
       "Movie",
       "TvSeries"
     ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=hdfilmcehennemi.com&sz=128",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=hdfilmcehennemi.land&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-e81cb2527870d8c9c9c7010dcb82fec7b4758a736d94b89e879082c07334f030"
+    "fileHash": "sha256-37b155cf61b8850a5596d5cb6c0a7c9535ce6d431e98980212840068d5e7c1af"
   },
   {
     "url": "https://raw.githubusercontent.com/baristomruk-max/BTVault/builds/HDFilmCehennemi2.cs3",
@@ -898,7 +877,7 @@
   {
     "url": "https://raw.githubusercontent.com/baristomruk-max/BTVault/builds/IzleAI.cs3",
     "status": 1,
-    "version": 8,
+    "version": 10,
     "name": "IzleAI",
     "internalName": "IzleAI",
     "authors": [
@@ -906,7 +885,7 @@
       "keyiflerolsun"
     ],
     "description": "1080P yabancı film izle, Türkçe dublaj ve Türkçe altyazılı film seçenekleri ile Türkiye'nin en geniş film arşivi 720pizle Full hd film izle.",
-    "fileSize": 33056,
+    "fileSize": 34296,
     "repositoryUrl": "https://github.com/baristomruk-max/BTVault",
     "language": "tr",
     "tvTypes": [
@@ -915,39 +894,40 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=selcukflix.app&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-94d07fc94653f9634d92cbd519de941c4123104f01fa4c06d2955eb4ae6cf61d"
+    "fileHash": "sha256-a61b4e3878595d94eb1b2ad8560e03ac0a8f3f93f0ad4e79dbb9d693a4b69bea"
   },
   {
-    "url": "https://raw.githubusercontent.com/feroxx/Kekik-cloudstream/builds/JetFilmizle.cs3",
+    "url": "https://raw.githubusercontent.com/baristomruk-max/BTVault/builds/JetFilmizle.cs3",
     "status": 1,
-    "version": 50,
+    "version": 23,
     "name": "JetFilmizle",
     "internalName": "JetFilmizle",
     "authors": [
+      "BTcozum",
       "keyiflerolsun"
     ],
     "description": "Binlerce Film İzleme Seçeneğiyle En İyi Film İzleme Sitesi",
-    "fileSize": 18690,
-    "repositoryUrl": "https://github.com/feroxx/Kekik-cloudstream",
+    "fileSize": 22972,
+    "repositoryUrl": "https://github.com/baristomruk-max/BTVault",
     "language": "tr",
     "tvTypes": [
       "Movie"
     ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=https://jetfilmizle.de&sz=128",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=jetfilmizle.app&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-d4a74f5897876ea9cd7e6b9ef2aa304a335f33d24a9f6db19a26834a2758af33"
+    "fileHash": "sha256-9e4af239204f618848d7fe281af06a7359a42531e1527bce3e7c743cba0630c0"
   },
   {
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/LoveFilm.cs3",
     "status": 1,
-    "version": 7,
+    "version": 8,
     "name": "LoveFilm",
     "internalName": "LoveFilm",
     "authors": [
       "MRC"
     ],
     "description": "LoveFilm - Türkçe dublaj ve altyazılı Full HD yerli ve yabancı filmler.",
-    "fileSize": 52350,
+    "fileSize": 53818,
     "repositoryUrl": "https://github.com/lepotane/MRC-builds",
     "language": "tr",
     "tvTypes": [
@@ -956,7 +936,7 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=https://lovefilmizle.net&sz=128",
     "apiVersion": 1,
-    "fileHash": "sha256-9b71369be8847f919efbd77b4d8cb6981a0d8db4c76be48655e06dea627c8a52"
+    "fileHash": "sha256-23af49137ca7a59bb4087bdaa3c6cf49f65945bb7278016d227c52affc30e88d"
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=minidiziizle.com&sz=%size%",
@@ -1088,25 +1068,24 @@
     "fileHash": "sha256-23ec018dc44326b4fee742e2499ba8d42b4c0cac301e31f392b623499ba0a18a"
   },
   {
-    "url": "https://raw.githubusercontent.com/feroxx/Kekik-cloudstream/builds/SezonlukDizi.cs3",
+    "url": "https://raw.githubusercontent.com/baristomruk-max/BTVault/builds/SezonlukDizi.cs3",
     "status": 1,
-    "version": 9,
+    "version": 3,
     "name": "SezonlukDizi",
     "internalName": "SezonlukDizi",
     "authors": [
-      "keyiflerolsun",
-      "JustRelaxable"
+      "BTcozum"
     ],
-    "description": "Güncel ve eski dizileri en iyi görüntü kalitesiyle bulabileceğiniz yabancı dizi izleme siteniz.",
-    "fileSize": 21851,
-    "repositoryUrl": "https://github.com/feroxx/Kekik-cloudstream",
+    "description": "SezonlukDizi - Guncel ve eski dizileri en iyi goruntu kalitesiyle izleyin",
+    "fileSize": 25963,
+    "repositoryUrl": "https://github.com/baristomruk-max/BTVault",
     "language": "tr",
     "tvTypes": [
       "TvSeries"
     ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=sezonlukdizi6.com&sz=128",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=sezonlukdizi.cc&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-d20e1936290d33d0aa1ea07a262b371bcfcd866e56363cc2dcf1c1abd60eb91a"
+    "fileHash": "sha256-e4e8f7b7041bc0bf303984bd36beed385c54837b9d6973c52f5766592a5b8337"
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=sezonlukdizi.one&sz=%size%",
@@ -1155,14 +1134,14 @@
   {
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/Sinefy.cs3",
     "status": 1,
-    "version": 6,
+    "version": 7,
     "name": "Sinefy",
     "internalName": "Sinefy",
     "authors": [
       "MRC"
     ],
     "description": "Sinefy - Vizyondaki yabancı filmler ve diziler Türkçe dublaj ve altyazılı (selcukflix/dizilla platformu).",
-    "fileSize": 62563,
+    "fileSize": 75831,
     "repositoryUrl": "https://github.com/lepotane/MRC-builds",
     "language": "tr",
     "tvTypes": [
@@ -1171,27 +1150,28 @@
     ],
     "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://sinefy3.com/&size=128",
     "apiVersion": 1,
-    "fileHash": "sha256-86b71e60d2e529167f05d891cf7131b3b900fa8437c43e829e07e62f22b049e1"
+    "fileHash": "sha256-cce96a7e94c7ffc07a9563c8152a6c2fb969c57445b95798c9ef0d48343c6232"
   },
   {
-    "url": "https://raw.githubusercontent.com/feroxx/Kekik-cloudstream/builds/SinemaCX.cs3",
+    "iconUrl": "https://www.google.com/s2/favicons?sz=128&domain=sinema.gg",
+    "fileHash": "sha256-aeadc185503c10a59821b9fe83b430a24fcb67ca27d9cb5f3c102b2d00a898f9",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/Emre-Kahveci/CloudStreamHub",
+    "fileSize": 166775,
     "status": 1,
-    "version": 26,
-    "name": "SinemaCX",
-    "internalName": "SinemaCX",
+    "language": "tr",
     "authors": [
+      "CloudStreamTR",
       "keyiflerolsun"
     ],
-    "description": "Güncel ve en iyi yabancı filmleri yüksek görüntü kalitesinde, Türkçe dublaj ve altyazı seçenekleriyle filmleri full izleyin.",
-    "fileSize": 16712,
-    "repositoryUrl": "https://github.com/feroxx/Kekik-cloudstream",
-    "language": "tr",
     "tvTypes": [
       "Movie"
     ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=www.sinema.cx&sz=128",
-    "apiVersion": 1,
-    "fileHash": "sha256-f3cbca05555b5f02609b6c7c928d87402acca77df3081ca27f2b31a95c9b01bf"
+    "version": 24,
+    "internalName": "SinemaCX",
+    "description": "SinemaCX - Güncel yerli ve yabancı film arşivi",
+    "url": "https://raw.githubusercontent.com/Emre-Kahveci/CloudStreamHub/builds/SinemaCX.cs3",
+    "name": "SinemaCX"
   },
   {
     "url": "https://raw.githubusercontent.com/feroxx/Kekik-cloudstream/builds/Sinewix.cs3",
@@ -1320,24 +1300,25 @@
     "fileHash": "sha256-d54232ff4ec08f5692641b13d8ab958f41d62200ca20466b8ea1421e4a0928b3"
   },
   {
-    "url": "https://raw.githubusercontent.com/feroxx/Kekik-cloudstream/builds/WebteIzle.cs3",
+    "url": "https://raw.githubusercontent.com/baristomruk-max/BTVault/builds/WebteIzle.cs3",
     "status": 1,
-    "version": 21,
+    "version": 18,
     "name": "WebteIzle",
     "internalName": "WebteIzle",
     "authors": [
+      "BTcozum",
       "keyiflerolsun"
     ],
     "description": "Her türlü filmi ister dublaj ister altyazılı, en kaliteli bir şekilde izleyebileceğiniz arşivi en geniş gerçek film izleme siteniz.",
-    "fileSize": 24117,
-    "repositoryUrl": "https://github.com/feroxx/Kekik-cloudstream",
+    "fileSize": 27009,
+    "repositoryUrl": "https://github.com/baristomruk-max/BTVault",
     "language": "tr",
     "tvTypes": [
       "Movie"
     ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=webteizle3.xyz&sz=128",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=webteizle2.com&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-c014c951be6263c0eea12449fa1ebf5b0cbd309bf7359afff7dc4f9720540d63"
+    "fileHash": "sha256-c2c9799ede3d741d6d088b6881008d6f6fa6d1ee7cde2938ea3b78a77b10b84f"
   },
   {
     "url": "https://raw.githubusercontent.com/baristomruk-max/BTVault/builds/XPrime.cs3",

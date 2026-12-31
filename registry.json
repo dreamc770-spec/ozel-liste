@@ -322,10 +322,10 @@
           "site_cell": "[iptv-org.github.io](https://iptv-org.github.io)",
           "domain": "iptv-org.github.io",
           "version": "6",
-          "kaynak_tarih": "2026-12-05",
-          "bizim_tarih": "2026-12-05",
+          "kaynak_tarih": "2026-12-31",
+          "bizim_tarih": "2026-12-31",
           "not": "",
-          "secim": "duplicate"
+          "secim": "aktif"
         },
         {
           "name": "CanliTV",
@@ -339,7 +339,7 @@
           "kaynak_tarih": "2026-12-27",
           "bizim_tarih": "2026-12-27",
           "not": "",
-          "secim": "aktif"
+          "secim": "duplicate"
         }
       ]
     },
@@ -390,9 +390,9 @@
           "source_cell": "[Emre-Kahveci/CloudStreamHub](https://github.com/Emre-Kahveci/CloudStreamHub)",
           "site_cell": "—",
           "domain": "—",
-          "version": "42",
-          "kaynak_tarih": "2026-10-26",
-          "bizim_tarih": "2026-10-26",
+          "version": "47",
+          "kaynak_tarih": "2026-12-30",
+          "bizim_tarih": "2026-12-30",
           "not": "",
           "secim": "aktif"
         }
@@ -410,10 +410,10 @@
           "site_cell": "[ddizi.tel](https://ddizi.tel)",
           "domain": "ddizi.tel",
           "version": "3",
-          "kaynak_tarih": "2026-12-05",
-          "bizim_tarih": "2026-12-05",
+          "kaynak_tarih": "2026-12-31",
+          "bizim_tarih": "2026-12-31",
           "not": "",
-          "secim": "duplicate"
+          "secim": "aktif"
         },
         {
           "name": "Ddizi",
@@ -427,7 +427,7 @@
           "kaynak_tarih": "2026-12-27",
           "bizim_tarih": "2026-12-27",
           "not": "",
-          "secim": "aktif"
+          "secim": "duplicate"
         },
         {
           "name": "DDizi",
@@ -509,10 +509,10 @@
           "site_cell": "[dizibox.live](https://dizibox.live)",
           "domain": "dizibox.live",
           "version": "4",
-          "kaynak_tarih": "2026-12-05",
-          "bizim_tarih": "2026-12-05",
+          "kaynak_tarih": "2026-12-31",
+          "bizim_tarih": "2026-12-31",
           "not": "",
-          "secim": "duplicate"
+          "secim": "aktif"
         },
         {
           "name": "DiziBox",
@@ -526,7 +526,7 @@
           "kaynak_tarih": "2026-12-27",
           "bizim_tarih": "2026-12-27",
           "not": "",
-          "secim": "aktif"
+          "secim": "duplicate"
         },
         {
           "name": "DiziBox",
@@ -536,8 +536,8 @@
           "source_cell": "[lepotane/MRC-builds](https://github.com/lepotane/MRC-builds)",
           "site_cell": "[dizibox.de](https://dizibox.de)",
           "domain": "dizibox.de",
-          "version": "21",
-          "kaynak_tarih": "2026-11-15",
+          "version": "22",
+          "kaynak_tarih": "2026-12-31",
           "bizim_tarih": "2026-11-15",
           "not": "",
           "secim": "duplicate"
@@ -563,32 +563,13 @@
         }
       ]
     },
-    "name:dizigecesi": {
-      "name": "Dizigecesi",
-      "candidates": [
-        {
-          "name": "Dizigecesi",
-          "listed": true,
-          "order": 17,
-          "source": "Emre-Kahveci/CloudStreamHub",
-          "source_cell": "[Emre-Kahveci/CloudStreamHub](https://github.com/Emre-Kahveci/CloudStreamHub)",
-          "site_cell": "[dizigecesi.com](https://dizigecesi.com)",
-          "domain": "dizigecesi.com",
-          "version": "20",
-          "kaynak_tarih": "2026-10-26",
-          "bizim_tarih": "2026-10-26",
-          "not": "",
-          "secim": "aktif"
-        }
-      ]
-    },
     "name:dizigom": {
       "name": "Dizigom",
       "candidates": [
         {
           "name": "Dizigom",
           "listed": true,
-          "order": 18,
+          "order": 17,
           "source": "Jung1330/StreamTest",
           "source_cell": "[Jung1330/StreamTest](https://github.com/Jung1330/StreamTest)",
           "site_cell": "[dizigom.news](https://dizigom.news)",
@@ -602,27 +583,27 @@
         {
           "name": "DiziGom",
           "listed": true,
-          "order": 19,
+          "order": 18,
           "source": "baristomruk-max/BTVault",
           "source_cell": "[baristomruk-max/BTVault](https://github.com/baristomruk-max/BTVault)",
           "site_cell": "[dizigom.news](https://dizigom.news)",
           "domain": "dizigom.news",
           "version": "3",
-          "kaynak_tarih": "2026-12-05",
-          "bizim_tarih": "2026-12-05",
+          "kaynak_tarih": "2026-12-31",
+          "bizim_tarih": "2026-12-31",
           "not": "",
           "secim": "aktif"
         },
         {
           "name": "DiziGom",
           "listed": true,
-          "order": 20,
+          "order": 19,
           "source": "lepotane/MRC-builds",
           "source_cell": "[lepotane/MRC-builds](https://github.com/lepotane/MRC-builds)",
           "site_cell": "[dizigom1.co](https://dizigom1.co)",
           "domain": "dizigom1.co",
-          "version": "19",
-          "kaynak_tarih": "2026-11-15",
+          "version": "21",
+          "kaynak_tarih": "2026-12-31",
           "bizim_tarih": "2026-11-15",
           "not": "",
           "secim": "duplicate"
@@ -635,14 +616,14 @@
         {
           "name": "DiziIzle",
           "listed": true,
-          "order": 21,
+          "order": 20,
           "source": "Emre-Kahveci/CloudStreamHub",
           "source_cell": "[Emre-Kahveci/CloudStreamHub](https://github.com/Emre-Kahveci/CloudStreamHub)",
           "site_cell": "[diziizle.you](https://diziizle.you)",
           "domain": "diziizle.you",
-          "version": "6",
-          "kaynak_tarih": "2026-10-26",
-          "bizim_tarih": "2026-10-26",
+          "version": "10",
+          "kaynak_tarih": "2026-12-30",
+          "bizim_tarih": "2026-12-30",
           "not": "",
           "secim": "aktif"
         }
@@ -672,7 +653,7 @@
         {
           "name": "DiziLife",
           "listed": true,
-          "order": 22,
+          "order": 21,
           "source": "blackhope01/cloudstream-plugins",
           "source_cell": "[blackhope01/cloudstream-plugins](https://github.com/blackhope01/cloudstream-plugins)",
           "site_cell": "[dizi73.life](https://dizi73.life)",
@@ -691,7 +672,7 @@
         {
           "name": "Dizilla",
           "listed": true,
-          "order": 23,
+          "order": 22,
           "source": "Jung1330/StreamTest",
           "source_cell": "[Jung1330/StreamTest](https://github.com/Jung1330/StreamTest)",
           "site_cell": "[dizilla.la](https://dizilla.la)",
@@ -705,21 +686,21 @@
         {
           "name": "Dizilla",
           "listed": true,
-          "order": 24,
+          "order": 23,
           "source": "baristomruk-max/BTVault",
           "source_cell": "[baristomruk-max/BTVault](https://github.com/baristomruk-max/BTVault)",
           "site_cell": "[dizilla.la](https://dizilla.la)",
           "domain": "dizilla.la",
-          "version": "18",
-          "kaynak_tarih": "2026-12-05",
-          "bizim_tarih": "2026-12-05",
+          "version": "19",
+          "kaynak_tarih": "2026-12-31",
+          "bizim_tarih": "2026-12-31",
           "not": "",
-          "secim": "duplicate"
+          "secim": "aktif"
         },
         {
           "name": "Dizilla",
           "listed": true,
-          "order": 25,
+          "order": 24,
           "source": "feroxx/Kekik-cloudstream",
           "source_cell": "[feroxx/Kekik-cloudstream](https://github.com/feroxx/Kekik-cloudstream)",
           "site_cell": "[dizilla.now](https://dizilla.now)",
@@ -728,18 +709,18 @@
           "kaynak_tarih": "2026-12-27",
           "bizim_tarih": "2026-12-27",
           "not": "",
-          "secim": "aktif"
+          "secim": "duplicate"
         },
         {
           "name": "Dizilla",
           "listed": true,
-          "order": 26,
+          "order": 25,
           "source": "lepotane/MRC-builds",
           "source_cell": "[lepotane/MRC-builds](https://github.com/lepotane/MRC-builds)",
           "site_cell": "[dizilla.club](https://dizilla.club)",
           "domain": "dizilla.club",
-          "version": "12",
-          "kaynak_tarih": "2026-11-19",
+          "version": "13",
+          "kaynak_tarih": "2026-12-31",
           "bizim_tarih": "2026-11-19",
           "not": "",
           "secim": "duplicate"
@@ -752,7 +733,7 @@
         {
           "name": "Dizimag",
           "listed": true,
-          "order": 27,
+          "order": 26,
           "source": "Jung1330/StreamTest",
           "source_cell": "[Jung1330/StreamTest](https://github.com/Jung1330/StreamTest)",
           "site_cell": "[ddizimag2.icu](https://ddizimag2.icu)",
@@ -766,14 +747,14 @@
         {
           "name": "DiziMag",
           "listed": true,
-          "order": 28,
+          "order": 27,
           "source": "baristomruk-max/BTVault",
           "source_cell": "[baristomruk-max/BTVault](https://github.com/baristomruk-max/BTVault)",
           "site_cell": "[dizimag.onl](https://dizimag.onl)",
           "domain": "dizimag.onl",
           "version": "4",
-          "kaynak_tarih": "2026-12-05",
-          "bizim_tarih": "2026-12-05",
+          "kaynak_tarih": "2026-12-31",
+          "bizim_tarih": "2026-12-31",
           "not": "",
           "secim": "aktif"
         }
@@ -785,7 +766,7 @@
         {
           "name": "Dizimom",
           "listed": true,
-          "order": 29,
+          "order": 28,
           "source": "Jung1330/StreamTest",
           "source_cell": "[Jung1330/StreamTest](https://github.com/Jung1330/StreamTest)",
           "site_cell": "[ddizimom.icu](https://ddizimom.icu)",
@@ -799,7 +780,7 @@
         {
           "name": "DiziMom",
           "listed": true,
-          "order": 30,
+          "order": 29,
           "source": "feroxx/Kekik-cloudstream",
           "source_cell": "[feroxx/Kekik-cloudstream](https://github.com/feroxx/Kekik-cloudstream)",
           "site_cell": "[dizimom.plus](https://dizimom.plus)",
@@ -813,13 +794,13 @@
         {
           "name": "DiziMom",
           "listed": true,
-          "order": 31,
+          "order": 30,
           "source": "lepotane/MRC-builds",
           "source_cell": "[lepotane/MRC-builds](https://github.com/lepotane/MRC-builds)",
           "site_cell": "[dizimom.wiki](https://dizimom.wiki)",
           "domain": "dizimom.wiki",
-          "version": "14",
-          "kaynak_tarih": "2026-11-15",
+          "version": "16",
+          "kaynak_tarih": "2026-12-31",
           "bizim_tarih": "2026-11-15",
           "not": "",
           "secim": "duplicate"
@@ -832,7 +813,7 @@
         {
           "name": "Dizipal",
           "listed": true,
-          "order": 32,
+          "order": 31,
           "source": "Jung1330/StreamTest",
           "source_cell": "[Jung1330/StreamTest](https://github.com/Jung1330/StreamTest)",
           "site_cell": "[ddizipal.live](https://ddizipal.live)",
@@ -846,7 +827,7 @@
         {
           "name": "DiziPal",
           "listed": true,
-          "order": 33,
+          "order": 32,
           "source": "feroxx/Kekik-cloudstream",
           "source_cell": "[feroxx/Kekik-cloudstream](https://github.com/feroxx/Kekik-cloudstream)",
           "site_cell": "[dizipal1563.com](https://dizipal1563.com)",
@@ -860,13 +841,13 @@
         {
           "name": "DiziPal",
           "listed": true,
-          "order": 34,
+          "order": 33,
           "source": "lepotane/MRC-builds",
           "source_cell": "[lepotane/MRC-builds](https://github.com/lepotane/MRC-builds)",
           "site_cell": "[dizipal2142.com](https://dizipal2142.com)",
           "domain": "dizipal2142.com",
-          "version": "15",
-          "kaynak_tarih": "2026-11-19",
+          "version": "16",
+          "kaynak_tarih": "2026-12-31",
           "bizim_tarih": "2026-11-19",
           "not": "",
           "secim": "duplicate"
@@ -879,14 +860,14 @@
         {
           "name": "DiziPal2",
           "listed": true,
-          "order": 35,
+          "order": 34,
           "source": "lepotane/MRC-builds",
           "source_cell": "[lepotane/MRC-builds](https://github.com/lepotane/MRC-builds)",
           "site_cell": "[dizipal2142.com](https://dizipal2142.com)",
           "domain": "dizipal2142.com",
-          "version": "9",
-          "kaynak_tarih": "2026-11-19",
-          "bizim_tarih": "2026-11-19",
+          "version": "10",
+          "kaynak_tarih": "2026-12-31",
+          "bizim_tarih": "2026-12-31",
           "not": "",
           "secim": "aktif"
         }
@@ -898,7 +879,7 @@
         {
           "name": "DiziPalOriginal",
           "listed": true,
-          "order": 36,
+          "order": 35,
           "source": "feroxx/Kekik-cloudstream",
           "source_cell": "[feroxx/Kekik-cloudstream](https://github.com/feroxx/Kekik-cloudstream)",
           "site_cell": "[chessplyimages.cfd](https://chessplyimages.cfd)",
@@ -917,14 +898,14 @@
         {
           "name": "DiziPalOrijinal",
           "listed": true,
-          "order": 37,
+          "order": 36,
           "source": "lepotane/MRC-builds",
           "source_cell": "[lepotane/MRC-builds](https://github.com/lepotane/MRC-builds)",
           "site_cell": "[dizipal1581.com](https://dizipal1581.com)",
           "domain": "dizipal1581.com",
-          "version": "18",
-          "kaynak_tarih": "2026-11-19",
-          "bizim_tarih": "2026-11-19",
+          "version": "19",
+          "kaynak_tarih": "2026-12-31",
+          "bizim_tarih": "2026-12-31",
           "not": "",
           "secim": "aktif"
         }
@@ -936,21 +917,21 @@
         {
           "name": "Dizipod",
           "listed": true,
-          "order": 38,
+          "order": 37,
           "source": "baristomruk-max/BTVault",
           "source_cell": "[baristomruk-max/BTVault](https://github.com/baristomruk-max/BTVault)",
           "site_cell": "[dizipod.com](https://dizipod.com)",
           "domain": "dizipod.com",
           "version": "4",
-          "kaynak_tarih": "2026-12-05",
-          "bizim_tarih": "2026-12-05",
+          "kaynak_tarih": "2026-12-31",
+          "bizim_tarih": "2026-12-31",
           "not": "",
-          "secim": "duplicate"
+          "secim": "aktif"
         },
         {
           "name": "DiziPod",
           "listed": true,
-          "order": 39,
+          "order": 38,
           "source": "feroxx/Kekik-cloudstream",
           "source_cell": "[feroxx/Kekik-cloudstream](https://github.com/feroxx/Kekik-cloudstream)",
           "site_cell": "[dizipod.com](https://dizipod.com)",
@@ -959,12 +940,12 @@
           "kaynak_tarih": "2026-12-27",
           "bizim_tarih": "2026-12-27",
           "not": "",
-          "secim": "aktif"
+          "secim": "duplicate"
         },
         {
           "name": "DiziPod",
           "listed": true,
-          "order": 40,
+          "order": 39,
           "source": "lepotane/MRC-builds",
           "source_cell": "[lepotane/MRC-builds](https://github.com/lepotane/MRC-builds)",
           "site_cell": "[dizipod.com](https://dizipod.com)",
@@ -983,7 +964,7 @@
         {
           "name": "DiziRoll",
           "listed": true,
-          "order": 41,
+          "order": 40,
           "source": "bilhan50/BilhanTR",
           "source_cell": "[bilhan50/BilhanTR](https://github.com/bilhan50/BilhanTR)",
           "site_cell": "[diziroll.club](https://diziroll.club)",
@@ -1002,7 +983,7 @@
         {
           "name": "Diziwatch",
           "listed": true,
-          "order": 42,
+          "order": 41,
           "source": "Jung1330/StreamTest",
           "source_cell": "[Jung1330/StreamTest](https://github.com/Jung1330/StreamTest)",
           "site_cell": "[diziwatch.org](https://diziwatch.org)",
@@ -1021,7 +1002,7 @@
         {
           "name": "DiziYo",
           "listed": true,
-          "order": 43,
+          "order": 42,
           "source": "blackhope01/cloudstream-plugins",
           "source_cell": "[blackhope01/cloudstream-plugins](https://github.com/blackhope01/cloudstream-plugins)",
           "site_cell": "[diziyo.so](https://diziyo.so)",
@@ -1040,7 +1021,7 @@
         {
           "name": "Diziyou",
           "listed": true,
-          "order": 44,
+          "order": 43,
           "source": "Jung1330/StreamTest",
           "source_cell": "[Jung1330/StreamTest](https://github.com/Jung1330/StreamTest)",
           "site_cell": "[diziyou.love](https://diziyou.love)",
@@ -1054,21 +1035,21 @@
         {
           "name": "DiziYou",
           "listed": true,
-          "order": 45,
+          "order": 44,
           "source": "baristomruk-max/BTVault",
           "source_cell": "[baristomruk-max/BTVault](https://github.com/baristomruk-max/BTVault)",
           "site_cell": "[diziyou.co](https://diziyou.co)",
           "domain": "diziyou.co",
-          "version": "9",
-          "kaynak_tarih": "2026-12-05",
-          "bizim_tarih": "2026-12-05",
+          "version": "10",
+          "kaynak_tarih": "2026-12-31",
+          "bizim_tarih": "2026-12-31",
           "not": "",
-          "secim": "duplicate"
+          "secim": "aktif"
         },
         {
           "name": "DiziYou",
           "listed": true,
-          "order": 46,
+          "order": 45,
           "source": "feroxx/Kekik-cloudstream",
           "source_cell": "[feroxx/Kekik-cloudstream](https://github.com/feroxx/Kekik-cloudstream)",
           "site_cell": "[diziyou.one](https://diziyou.one)",
@@ -1077,18 +1058,18 @@
           "kaynak_tarih": "2026-12-27",
           "bizim_tarih": "2026-12-27",
           "not": "",
-          "secim": "aktif"
+          "secim": "duplicate"
         },
         {
           "name": "DiziYou",
           "listed": true,
-          "order": 47,
+          "order": 46,
           "source": "lepotane/MRC-builds",
           "source_cell": "[lepotane/MRC-builds](https://github.com/lepotane/MRC-builds)",
           "site_cell": "[diziyou.one](https://diziyou.one)",
           "domain": "diziyou.one",
-          "version": "11",
-          "kaynak_tarih": "2026-11-19",
+          "version": "12",
+          "kaynak_tarih": "2026-12-31",
           "bizim_tarih": "2026-11-19",
           "not": "",
           "secim": "duplicate"
@@ -1101,14 +1082,14 @@
         {
           "name": "DMax",
           "listed": true,
-          "order": 48,
+          "order": 47,
           "source": "baristomruk-max/BTVault",
           "source_cell": "[baristomruk-max/BTVault](https://github.com/baristomruk-max/BTVault)",
           "site_cell": "[dmax.com.tr](https://dmax.com.tr)",
           "domain": "dmax.com.tr",
           "version": "2",
-          "kaynak_tarih": "2026-12-05",
-          "bizim_tarih": "2026-12-05",
+          "kaynak_tarih": "2026-12-31",
+          "bizim_tarih": "2026-12-31",
           "not": "",
           "secim": "aktif"
         },
@@ -1169,7 +1150,7 @@
         {
           "name": "Dramadunyam",
           "listed": true,
-          "order": 49,
+          "order": 48,
           "source": "Jung1330/StreamTest",
           "source_cell": "[Jung1330/StreamTest](https://github.com/Jung1330/StreamTest)",
           "site_cell": "[dramadunyam.com](https://dramadunyam.com)",
@@ -1242,7 +1223,7 @@
         {
           "name": "FilmEkseni",
           "listed": true,
-          "order": 50,
+          "order": 49,
           "source": "blackhope01/cloudstream-plugins",
           "source_cell": "[blackhope01/cloudstream-plugins](https://github.com/blackhope01/cloudstream-plugins)",
           "site_cell": "[filmekseni.vip](https://filmekseni.vip)",
@@ -1256,13 +1237,13 @@
         {
           "name": "FilmEkseni",
           "listed": true,
-          "order": 51,
+          "order": 50,
           "source": "lepotane/MRC-builds",
           "source_cell": "[lepotane/MRC-builds](https://github.com/lepotane/MRC-builds)",
           "site_cell": "[filmekseni.vip](https://filmekseni.vip)",
           "domain": "filmekseni.vip",
-          "version": "7",
-          "kaynak_tarih": "2026-12-16",
+          "version": "8",
+          "kaynak_tarih": "2026-12-31",
           "bizim_tarih": "2026-11-15",
           "not": "",
           "secim": "duplicate"
@@ -1275,7 +1256,7 @@
         {
           "name": "FilmHane",
           "listed": true,
-          "order": 52,
+          "order": 51,
           "source": "blackhope01/cloudstream-plugins",
           "source_cell": "[blackhope01/cloudstream-plugins](https://github.com/blackhope01/cloudstream-plugins)",
           "site_cell": "[filmhane.shop](https://filmhane.shop)",
@@ -1294,14 +1275,14 @@
         {
           "name": "FilmIzyon",
           "listed": true,
-          "order": 53,
+          "order": 52,
           "source": "lepotane/MRC-builds",
           "source_cell": "[lepotane/MRC-builds](https://github.com/lepotane/MRC-builds)",
           "site_cell": "[filmizyon.com](https://filmizyon.com)",
           "domain": "filmizyon.com",
-          "version": "9",
-          "kaynak_tarih": "2026-11-15",
-          "bizim_tarih": "2026-11-15",
+          "version": "10",
+          "kaynak_tarih": "2026-12-31",
+          "bizim_tarih": "2026-12-31",
           "not": "",
           "secim": "aktif"
         }
@@ -1313,7 +1294,7 @@
         {
           "name": "Filmmakinesi",
           "listed": true,
-          "order": 54,
+          "order": 53,
           "source": "Jung1330/StreamTest",
           "source_cell": "[Jung1330/StreamTest](https://github.com/Jung1330/StreamTest)",
           "site_cell": "[filmmakinesi.to](https://filmmakinesi.to)",
@@ -1327,21 +1308,21 @@
         {
           "name": "FilmMakinesi",
           "listed": true,
-          "order": 55,
+          "order": 54,
           "source": "baristomruk-max/BTVault",
           "source_cell": "[baristomruk-max/BTVault](https://github.com/baristomruk-max/BTVault)",
           "site_cell": "[filmmakinesi.to](https://filmmakinesi.to)",
           "domain": "filmmakinesi.to",
           "version": "3",
-          "kaynak_tarih": "2026-12-05",
-          "bizim_tarih": "2026-12-05",
+          "kaynak_tarih": "2026-12-31",
+          "bizim_tarih": "2026-12-31",
           "not": "",
-          "secim": "duplicate"
+          "secim": "aktif"
         },
         {
           "name": "FilmMakinesi",
           "listed": true,
-          "order": 56,
+          "order": 55,
           "source": "feroxx/Kekik-cloudstream",
           "source_cell": "[feroxx/Kekik-cloudstream](https://github.com/feroxx/Kekik-cloudstream)",
           "site_cell": "[filmmakinesi.film](https://filmmakinesi.film)",
@@ -1350,18 +1331,18 @@
           "kaynak_tarih": "2026-12-27",
           "bizim_tarih": "2026-12-27",
           "not": "",
-          "secim": "aktif"
+          "secim": "duplicate"
         },
         {
           "name": "FilmMakinesi",
           "listed": true,
-          "order": 57,
+          "order": 56,
           "source": "lepotane/MRC-builds",
           "source_cell": "[lepotane/MRC-builds](https://github.com/lepotane/MRC-builds)",
           "site_cell": "[filmmakinesi.to](https://filmmakinesi.to)",
           "domain": "filmmakinesi.to",
-          "version": "8",
-          "kaynak_tarih": "2026-12-16",
+          "version": "9",
+          "kaynak_tarih": "2026-12-30",
           "bizim_tarih": "2026-11-19",
           "not": "",
           "secim": "duplicate"
@@ -1392,7 +1373,7 @@
         {
           "name": "FilmModu",
           "listed": true,
-          "order": 58,
+          "order": 57,
           "source": "feroxx/Kekik-cloudstream",
           "source_cell": "[feroxx/Kekik-cloudstream](https://github.com/feroxx/Kekik-cloudstream)",
           "site_cell": "[filmmodu.one](https://filmmodu.one)",
@@ -1400,6 +1381,20 @@
           "version": "19",
           "kaynak_tarih": "2026-12-27",
           "bizim_tarih": "2026-12-27",
+          "not": "",
+          "secim": "duplicate"
+        },
+        {
+          "name": "FilmModu",
+          "listed": true,
+          "order": 108,
+          "source": "baristomruk-max/BTVault",
+          "source_cell": "[baristomruk-max/BTVault](https://github.com/baristomruk-max/BTVault)",
+          "site_cell": "[filmmodu17.com](https://filmmodu17.com)",
+          "domain": "filmmodu17.com",
+          "version": "10",
+          "kaynak_tarih": "2026-12-31",
+          "bizim_tarih": "2026-12-31",
           "not": "",
           "secim": "aktif"
         }
@@ -1483,7 +1478,7 @@
         {
           "name": "FullHDFilm",
           "listed": true,
-          "order": 59,
+          "order": 58,
           "source": "feroxx/Kekik-cloudstream",
           "source_cell": "[feroxx/Kekik-cloudstream](https://github.com/feroxx/Kekik-cloudstream)",
           "site_cell": "[hdfilm.us](https://hdfilm.us)",
@@ -1502,7 +1497,7 @@
         {
           "name": "Fullhdfilmizlesene",
           "listed": true,
-          "order": 60,
+          "order": 59,
           "source": "Jung1330/StreamTest",
           "source_cell": "[Jung1330/StreamTest](https://github.com/Jung1330/StreamTest)",
           "site_cell": "[fullhdfilmizlesene.now](https://fullhdfilmizlesene.now)",
@@ -1516,7 +1511,7 @@
         {
           "name": "FullHDFilmizlesene",
           "listed": true,
-          "order": 61,
+          "order": 60,
           "source": "feroxx/Kekik-cloudstream",
           "source_cell": "[feroxx/Kekik-cloudstream](https://github.com/feroxx/Kekik-cloudstream)",
           "site_cell": "[fullhdfilmizlesene.de](https://fullhdfilmizlesene.de)",
@@ -1525,21 +1520,35 @@
           "kaynak_tarih": "2026-12-27",
           "bizim_tarih": "2026-12-27",
           "not": "",
-          "secim": "aktif"
+          "secim": "duplicate"
         },
         {
           "name": "FullHDFilmizlesene",
           "listed": true,
-          "order": 62,
+          "order": 61,
           "source": "lepotane/MRC-builds",
           "source_cell": "[lepotane/MRC-builds](https://github.com/lepotane/MRC-builds)",
           "site_cell": "[fullhdfilmizlesene.now](https://fullhdfilmizlesene.now)",
           "domain": "fullhdfilmizlesene.now",
-          "version": "7",
-          "kaynak_tarih": "2026-11-15",
+          "version": "8",
+          "kaynak_tarih": "2026-12-31",
           "bizim_tarih": "2026-11-15",
           "not": "",
           "secim": "duplicate"
+        },
+        {
+          "name": "FullHDFilmizlesene",
+          "listed": true,
+          "order": 109,
+          "source": "Emre-Kahveci/CloudStreamHub",
+          "source_cell": "[Emre-Kahveci/CloudStreamHub](https://github.com/Emre-Kahveci/CloudStreamHub)",
+          "site_cell": "[fullhdfilmizlesene.now](https://fullhdfilmizlesene.now)",
+          "domain": "fullhdfilmizlesene.now",
+          "version": "24",
+          "kaynak_tarih": "2026-12-30",
+          "bizim_tarih": "2026-12-30",
+          "not": "",
+          "secim": "aktif"
         }
       ]
     },
@@ -1603,7 +1612,7 @@
         {
           "name": "Hdfilmcehennemi",
           "listed": true,
-          "order": 63,
+          "order": 62,
           "source": "Jung1330/StreamTest",
           "source_cell": "[Jung1330/StreamTest](https://github.com/Jung1330/StreamTest)",
           "site_cell": "[hdfilmcehennemi.nl](https://hdfilmcehennemi.nl)",
@@ -1617,21 +1626,21 @@
         {
           "name": "HDFilmCehennemi",
           "listed": true,
-          "order": 64,
+          "order": 63,
           "source": "baristomruk-max/BTVault",
           "source_cell": "[baristomruk-max/BTVault](https://github.com/baristomruk-max/BTVault)",
           "site_cell": "[hdfilmcehennemi.land](https://hdfilmcehennemi.land)",
           "domain": "hdfilmcehennemi.land",
           "version": "3",
-          "kaynak_tarih": "2026-12-05",
-          "bizim_tarih": "2026-12-05",
+          "kaynak_tarih": "2026-12-31",
+          "bizim_tarih": "2026-12-31",
           "not": "",
-          "secim": "duplicate"
+          "secim": "aktif"
         },
         {
           "name": "HDFilmCehennemi",
           "listed": true,
-          "order": 65,
+          "order": 64,
           "source": "feroxx/Kekik-cloudstream",
           "source_cell": "[feroxx/Kekik-cloudstream](https://github.com/feroxx/Kekik-cloudstream)",
           "site_cell": "[hdfilmcehennemi.com](https://hdfilmcehennemi.com)",
@@ -1640,18 +1649,18 @@
           "kaynak_tarih": "2026-12-27",
           "bizim_tarih": "2026-12-27",
           "not": "",
-          "secim": "aktif"
+          "secim": "duplicate"
         },
         {
           "name": "HDFilmCehennemi",
           "listed": true,
-          "order": 66,
+          "order": 65,
           "source": "lepotane/MRC-builds",
           "source_cell": "[lepotane/MRC-builds](https://github.com/lepotane/MRC-builds)",
           "site_cell": "[hdfilmcehennemi.nl](https://hdfilmcehennemi.nl)",
           "domain": "hdfilmcehennemi.nl",
-          "version": "11",
-          "kaynak_tarih": "2026-12-16",
+          "version": "12",
+          "kaynak_tarih": "2026-12-30",
           "bizim_tarih": "2026-11-19",
           "not": "",
           "secim": "duplicate"
@@ -1664,27 +1673,27 @@
         {
           "name": "HDFilmCehennemi2",
           "listed": true,
-          "order": 67,
+          "order": 66,
           "source": "baristomruk-max/BTVault",
           "source_cell": "[baristomruk-max/BTVault](https://github.com/baristomruk-max/BTVault)",
           "site_cell": "[hdfilmcehennemi2.biz](https://hdfilmcehennemi2.biz)",
           "domain": "hdfilmcehennemi2.biz",
           "version": "6",
-          "kaynak_tarih": "2026-12-05",
-          "bizim_tarih": "2026-12-05",
+          "kaynak_tarih": "2026-12-31",
+          "bizim_tarih": "2026-12-31",
           "not": "",
           "secim": "aktif"
         },
         {
           "name": "HdFilmCehennemi2",
           "listed": true,
-          "order": 68,
+          "order": 67,
           "source": "lepotane/MRC-builds",
           "source_cell": "[lepotane/MRC-builds](https://github.com/lepotane/MRC-builds)",
           "site_cell": "[hdfilmcehennemi2.biz](https://hdfilmcehennemi2.biz)",
           "domain": "hdfilmcehennemi2.biz",
-          "version": "6",
-          "kaynak_tarih": "2026-11-15",
+          "version": "7",
+          "kaynak_tarih": "2026-12-31",
           "bizim_tarih": "2026-11-15",
           "not": "",
           "secim": "duplicate"
@@ -1697,7 +1706,7 @@
         {
           "name": "HDFilmDelisi",
           "listed": true,
-          "order": 69,
+          "order": 68,
           "source": "feroxx/Kekik-cloudstream",
           "source_cell": "[feroxx/Kekik-cloudstream](https://github.com/feroxx/Kekik-cloudstream)",
           "site_cell": "[hdfilmdelisi.com](https://hdfilmdelisi.com)",
@@ -1711,7 +1720,7 @@
         {
           "name": "HDFilmDelisi",
           "listed": true,
-          "order": 70,
+          "order": 69,
           "source": "lepotane/MRC-builds",
           "source_cell": "[lepotane/MRC-builds](https://github.com/lepotane/MRC-builds)",
           "site_cell": "[hdfilmdelisi.one](https://hdfilmdelisi.one)",
@@ -1730,7 +1739,7 @@
         {
           "name": "Hdfilmizle",
           "listed": true,
-          "order": 71,
+          "order": 70,
           "source": "Jung1330/StreamTest",
           "source_cell": "[Jung1330/StreamTest](https://github.com/Jung1330/StreamTest)",
           "site_cell": "[hdfilmizle.live](https://hdfilmizle.live)",
@@ -1744,14 +1753,14 @@
         {
           "name": "HDFilmIzle",
           "listed": true,
-          "order": 72,
+          "order": 71,
           "source": "baristomruk-max/BTVault",
           "source_cell": "[baristomruk-max/BTVault](https://github.com/baristomruk-max/BTVault)",
           "site_cell": "[hdfilmizle.live](https://hdfilmizle.live)",
           "domain": "hdfilmizle.live",
           "version": "4",
-          "kaynak_tarih": "2026-12-05",
-          "bizim_tarih": "2026-12-05",
+          "kaynak_tarih": "2026-12-31",
+          "bizim_tarih": "2026-12-31",
           "not": "",
           "secim": "aktif"
         }
@@ -1763,7 +1772,7 @@
         {
           "name": "Hdkore",
           "listed": true,
-          "order": 73,
+          "order": 72,
           "source": "Jung1330/StreamTest",
           "source_cell": "[Jung1330/StreamTest](https://github.com/Jung1330/StreamTest)",
           "site_cell": "[hdkore1.com](https://hdkore1.com)",
@@ -1782,7 +1791,7 @@
         {
           "name": "InatBox",
           "listed": true,
-          "order": 74,
+          "order": 73,
           "source": "feroxx/Kekik-cloudstream",
           "source_cell": "[feroxx/Kekik-cloudstream](https://github.com/feroxx/Kekik-cloudstream)",
           "site_cell": "—",
@@ -1801,7 +1810,7 @@
         {
           "name": "InatBoxBC",
           "listed": true,
-          "order": 75,
+          "order": 74,
           "source": "lepotane/MRC-builds",
           "source_cell": "[lepotane/MRC-builds](https://github.com/lepotane/MRC-builds)",
           "site_cell": "—",
@@ -1838,14 +1847,14 @@
         {
           "name": "IzleAI",
           "listed": true,
-          "order": 76,
+          "order": 75,
           "source": "baristomruk-max/BTVault",
           "source_cell": "[baristomruk-max/BTVault](https://github.com/baristomruk-max/BTVault)",
           "site_cell": "[selcukflix.app](https://selcukflix.app)",
           "domain": "selcukflix.app",
-          "version": "8",
-          "kaynak_tarih": "2026-12-05",
-          "bizim_tarih": "2026-12-05",
+          "version": "10",
+          "kaynak_tarih": "2026-12-31",
+          "bizim_tarih": "2026-12-31",
           "not": "",
           "secim": "aktif"
         }
@@ -1857,7 +1866,7 @@
         {
           "name": "Jetfilmizle",
           "listed": true,
-          "order": 77,
+          "order": 76,
           "source": "Jung1330/StreamTest",
           "source_cell": "[Jung1330/StreamTest](https://github.com/Jung1330/StreamTest)",
           "site_cell": "[jetfilmizle.app](https://jetfilmizle.app)",
@@ -1871,21 +1880,21 @@
         {
           "name": "JetFilmizle",
           "listed": true,
-          "order": 78,
+          "order": 77,
           "source": "baristomruk-max/BTVault",
           "source_cell": "[baristomruk-max/BTVault](https://github.com/baristomruk-max/BTVault)",
           "site_cell": "[jetfilmizle.app](https://jetfilmizle.app)",
           "domain": "jetfilmizle.app",
           "version": "23",
-          "kaynak_tarih": "2026-12-05",
-          "bizim_tarih": "2026-12-05",
+          "kaynak_tarih": "2026-12-31",
+          "bizim_tarih": "2026-12-31",
           "not": "",
-          "secim": "duplicate"
+          "secim": "aktif"
         },
         {
           "name": "JetFilmizle",
           "listed": true,
-          "order": 79,
+          "order": 78,
           "source": "feroxx/Kekik-cloudstream",
           "source_cell": "[feroxx/Kekik-cloudstream](https://github.com/feroxx/Kekik-cloudstream)",
           "site_cell": "[jetfilmizle.de](https://jetfilmizle.de)",
@@ -1894,18 +1903,18 @@
           "kaynak_tarih": "2026-12-27",
           "bizim_tarih": "2026-12-27",
           "not": "",
-          "secim": "aktif"
+          "secim": "duplicate"
         },
         {
           "name": "JetFilmizle",
           "listed": true,
-          "order": 80,
+          "order": 79,
           "source": "lepotane/MRC-builds",
           "source_cell": "[lepotane/MRC-builds](https://github.com/lepotane/MRC-builds)",
           "site_cell": "[jetfilmizle.now](https://jetfilmizle.now)",
           "domain": "jetfilmizle.now",
-          "version": "4",
-          "kaynak_tarih": "2026-11-15",
+          "version": "5",
+          "kaynak_tarih": "2026-12-31",
           "bizim_tarih": "2026-11-15",
           "not": "",
           "secim": "duplicate"
@@ -2044,7 +2053,7 @@
         {
           "name": "LoveFilm",
           "listed": true,
-          "order": 81,
+          "order": 80,
           "source": "blackhope01/cloudstream-plugins",
           "source_cell": "[blackhope01/cloudstream-plugins](https://github.com/blackhope01/cloudstream-plugins)",
           "site_cell": "[lovefilmizle.net](https://lovefilmizle.net)",
@@ -2058,14 +2067,14 @@
         {
           "name": "LoveFilm",
           "listed": true,
-          "order": 82,
+          "order": 81,
           "source": "lepotane/MRC-builds",
           "source_cell": "[lepotane/MRC-builds](https://github.com/lepotane/MRC-builds)",
           "site_cell": "[lovefilmizle.net](https://lovefilmizle.net)",
           "domain": "lovefilmizle.net",
-          "version": "7",
-          "kaynak_tarih": "2026-11-15",
-          "bizim_tarih": "2026-11-15",
+          "version": "8",
+          "kaynak_tarih": "2026-12-31",
+          "bizim_tarih": "2026-12-31",
           "not": "",
           "secim": "aktif"
         }
@@ -2077,7 +2086,7 @@
         {
           "name": "Minidiziizle",
           "listed": true,
-          "order": 83,
+          "order": 82,
           "source": "Jung1330/StreamTest",
           "source_cell": "[Jung1330/StreamTest](https://github.com/Jung1330/StreamTest)",
           "site_cell": "[minidiziizle.com](https://minidiziizle.com)",
@@ -2168,7 +2177,7 @@
         {
           "name": "Myasiantv",
           "listed": true,
-          "order": 84,
+          "order": 83,
           "source": "Jung1330/StreamTest",
           "source_cell": "[Jung1330/StreamTest](https://github.com/Jung1330/StreamTest)",
           "site_cell": "[myasiantv.here](https://myasiantv.here)",
@@ -2259,14 +2268,14 @@
         {
           "name": "powerDizi",
           "listed": true,
-          "order": 85,
+          "order": 84,
           "source": "baristomruk-max/BTVault",
           "source_cell": "[baristomruk-max/BTVault](https://github.com/baristomruk-max/BTVault)",
           "site_cell": "[power](https://power)",
           "domain": "power",
           "version": "2",
-          "kaynak_tarih": "2026-12-05",
-          "bizim_tarih": "2026-12-05",
+          "kaynak_tarih": "2026-12-31",
+          "bizim_tarih": "2026-12-31",
           "not": "",
           "secim": "aktif"
         }
@@ -2278,14 +2287,14 @@
         {
           "name": "powerSinema",
           "listed": true,
-          "order": 86,
+          "order": 85,
           "source": "baristomruk-max/BTVault",
           "source_cell": "[baristomruk-max/BTVault](https://github.com/baristomruk-max/BTVault)",
           "site_cell": "[power](https://power)",
           "domain": "power",
           "version": "2",
-          "kaynak_tarih": "2026-12-05",
-          "bizim_tarih": "2026-12-05",
+          "kaynak_tarih": "2026-12-31",
+          "bizim_tarih": "2026-12-31",
           "not": "",
           "secim": "aktif"
         }
@@ -2351,7 +2360,7 @@
         {
           "name": "SelcukFlix",
           "listed": true,
-          "order": 87,
+          "order": 86,
           "source": "feroxx/Kekik-cloudstream",
           "source_cell": "[feroxx/Kekik-cloudstream](https://github.com/feroxx/Kekik-cloudstream)",
           "site_cell": "[selcukflix.co](https://selcukflix.co)",
@@ -2365,13 +2374,13 @@
         {
           "name": "SelcukFlix",
           "listed": true,
-          "order": 88,
+          "order": 87,
           "source": "lepotane/MRC-builds",
           "source_cell": "[lepotane/MRC-builds](https://github.com/lepotane/MRC-builds)",
           "site_cell": "[selcukflix.com](https://selcukflix.com)",
           "domain": "selcukflix.com",
-          "version": "9",
-          "kaynak_tarih": "2026-11-15",
+          "version": "10",
+          "kaynak_tarih": "2026-12-31",
           "bizim_tarih": "2026-11-15",
           "not": "",
           "secim": "duplicate"
@@ -2384,7 +2393,7 @@
         {
           "name": "SetFilmIzle",
           "listed": true,
-          "order": 89,
+          "order": 88,
           "source": "feroxx/Kekik-cloudstream",
           "source_cell": "[feroxx/Kekik-cloudstream](https://github.com/feroxx/Kekik-cloudstream)",
           "site_cell": "[setfilmizle.uk](https://setfilmizle.uk)",
@@ -2398,13 +2407,13 @@
         {
           "name": "SetFilmIzle",
           "listed": true,
-          "order": 90,
+          "order": 89,
           "source": "lepotane/MRC-builds",
           "source_cell": "[lepotane/MRC-builds](https://github.com/lepotane/MRC-builds)",
           "site_cell": "[setfilmizle.uk](https://setfilmizle.uk)",
           "domain": "setfilmizle.uk",
-          "version": "7",
-          "kaynak_tarih": "2026-11-15",
+          "version": "8",
+          "kaynak_tarih": "2026-12-31",
           "bizim_tarih": "2026-11-15",
           "not": "",
           "secim": "duplicate"
@@ -2417,21 +2426,21 @@
         {
           "name": "SezonlukDizi",
           "listed": true,
-          "order": 91,
+          "order": 90,
           "source": "baristomruk-max/BTVault",
           "source_cell": "[baristomruk-max/BTVault](https://github.com/baristomruk-max/BTVault)",
           "site_cell": "[sezonlukdizi.cc](https://sezonlukdizi.cc)",
           "domain": "sezonlukdizi.cc",
           "version": "3",
-          "kaynak_tarih": "2026-12-05",
-          "bizim_tarih": "2026-12-05",
+          "kaynak_tarih": "2026-12-31",
+          "bizim_tarih": "2026-12-31",
           "not": "",
-          "secim": "duplicate"
+          "secim": "aktif"
         },
         {
           "name": "SezonlukDizi",
           "listed": true,
-          "order": 92,
+          "order": 91,
           "source": "feroxx/Kekik-cloudstream",
           "source_cell": "[feroxx/Kekik-cloudstream](https://github.com/feroxx/Kekik-cloudstream)",
           "site_cell": "[sezonlukdizi6.com](https://sezonlukdizi6.com)",
@@ -2440,12 +2449,12 @@
           "kaynak_tarih": "2026-12-27",
           "bizim_tarih": "2026-12-27",
           "not": "",
-          "secim": "aktif"
+          "secim": "duplicate"
         },
         {
           "name": "SezonlukDizi",
           "listed": true,
-          "order": 93,
+          "order": 92,
           "source": "lepotane/MRC-builds",
           "source_cell": "[lepotane/MRC-builds](https://github.com/lepotane/MRC-builds)",
           "site_cell": "[sezonlukdizi.cc](https://sezonlukdizi.cc)",
@@ -2464,7 +2473,7 @@
         {
           "name": "SezonlukFilm",
           "listed": true,
-          "order": 94,
+          "order": 93,
           "source": "bilhan50/BilhanTR",
           "source_cell": "[bilhan50/BilhanTR](https://github.com/bilhan50/BilhanTR)",
           "site_cell": "[sezonlukdizi.one](https://sezonlukdizi.one)",
@@ -2483,7 +2492,7 @@
         {
           "name": "Shortizle",
           "listed": true,
-          "order": 95,
+          "order": 94,
           "source": "Jung1330/StreamTest",
           "source_cell": "[Jung1330/StreamTest](https://github.com/Jung1330/StreamTest)",
           "site_cell": "[shortizle.com](https://shortizle.com)",
@@ -2520,14 +2529,14 @@
         {
           "name": "Sinefy",
           "listed": true,
-          "order": 96,
+          "order": 95,
           "source": "lepotane/MRC-builds",
           "source_cell": "[lepotane/MRC-builds](https://github.com/lepotane/MRC-builds)",
           "site_cell": "[sinefy3.com](https://sinefy3.com)",
           "domain": "sinefy3.com",
-          "version": "6",
-          "kaynak_tarih": "2026-11-19",
-          "bizim_tarih": "2026-11-19",
+          "version": "7",
+          "kaynak_tarih": "2026-12-31",
+          "bizim_tarih": "2026-12-31",
           "not": "",
           "secim": "aktif"
         }
@@ -2539,7 +2548,7 @@
         {
           "name": "SinemaCX",
           "listed": true,
-          "order": 97,
+          "order": 96,
           "source": "feroxx/Kekik-cloudstream",
           "source_cell": "[feroxx/Kekik-cloudstream](https://github.com/feroxx/Kekik-cloudstream)",
           "site_cell": "[sinema.cx](https://sinema.cx)",
@@ -2547,6 +2556,20 @@
           "version": "26",
           "kaynak_tarih": "2026-12-27",
           "bizim_tarih": "2026-12-27",
+          "not": "",
+          "secim": "duplicate"
+        },
+        {
+          "name": "SinemaCX",
+          "listed": true,
+          "order": 110,
+          "source": "Emre-Kahveci/CloudStreamHub",
+          "source_cell": "[Emre-Kahveci/CloudStreamHub](https://github.com/Emre-Kahveci/CloudStreamHub)",
+          "site_cell": "[sinema.gg](https://sinema.gg)",
+          "domain": "sinema.gg",
+          "version": "24",
+          "kaynak_tarih": "2026-12-30",
+          "bizim_tarih": "2026-12-30",
           "not": "",
           "secim": "aktif"
         }
@@ -2558,7 +2581,7 @@
         {
           "name": "Sinewix",
           "listed": true,
-          "order": 98,
+          "order": 97,
           "source": "feroxx/Kekik-cloudstream",
           "source_cell": "[feroxx/Kekik-cloudstream](https://github.com/feroxx/Kekik-cloudstream)",
           "site_cell": "[sinewix.site](https://sinewix.site)",
@@ -2577,7 +2600,7 @@
         {
           "name": "Sinezy",
           "listed": true,
-          "order": 99,
+          "order": 98,
           "source": "lepotane/MRC-builds",
           "source_cell": "[lepotane/MRC-builds](https://github.com/lepotane/MRC-builds)",
           "site_cell": "[sinezy.to](https://sinezy.to)",
@@ -2632,7 +2655,7 @@
         {
           "name": "Streamed",
           "listed": true,
-          "order": 100,
+          "order": 99,
           "source": "Kraptor123/Cs-Karma",
           "source_cell": "[Kraptor123/Cs-Karma](https://github.com/Kraptor123/Cs-Karma)",
           "site_cell": "[streamed.pk](https://streamed.pk)",
@@ -2687,7 +2710,7 @@
         {
           "name": "Tabii",
           "listed": true,
-          "order": 101,
+          "order": 100,
           "source": "altigenay/cloudstream-eklentiler",
           "source_cell": "[altigenay/cloudstream-eklentiler](https://github.com/altigenay/cloudstream-eklentiler)",
           "site_cell": "[cms-tabii-public-image.tabii.com](https://cms-tabii-public-image.tabii.com)",
@@ -2832,7 +2855,7 @@
         {
           "name": "TvDiziler",
           "listed": true,
-          "order": 102,
+          "order": 101,
           "source": "lepotane/MRC-builds",
           "source_cell": "[lepotane/MRC-builds](https://github.com/lepotane/MRC-builds)",
           "site_cell": "[tvdiziler.tv](https://tvdiziler.tv)",
@@ -2869,7 +2892,7 @@
         {
           "name": "UltraFilmizle",
           "listed": true,
-          "order": 103,
+          "order": 102,
           "source": "lepotane/MRC-builds",
           "source_cell": "[lepotane/MRC-builds](https://github.com/lepotane/MRC-builds)",
           "site_cell": "[ufilmizle.com](https://ufilmizle.com)",
@@ -2942,7 +2965,7 @@
         {
           "name": "Webteizle",
           "listed": true,
-          "order": 104,
+          "order": 103,
           "source": "blackhope01/cloudstream-plugins",
           "source_cell": "[blackhope01/cloudstream-plugins](https://github.com/blackhope01/cloudstream-plugins)",
           "site_cell": "[webteizle3.xyz](https://webteizle3.xyz)",
@@ -2956,7 +2979,7 @@
         {
           "name": "WebteIzle",
           "listed": true,
-          "order": 105,
+          "order": 104,
           "source": "feroxx/Kekik-cloudstream",
           "source_cell": "[feroxx/Kekik-cloudstream](https://github.com/feroxx/Kekik-cloudstream)",
           "site_cell": "[webteizle3.xyz](https://webteizle3.xyz)",
@@ -2964,6 +2987,20 @@
           "version": "21",
           "kaynak_tarih": "2026-12-27",
           "bizim_tarih": "2026-12-27",
+          "not": "",
+          "secim": "duplicate"
+        },
+        {
+          "name": "WebteIzle",
+          "listed": true,
+          "order": 111,
+          "source": "baristomruk-max/BTVault",
+          "source_cell": "[baristomruk-max/BTVault](https://github.com/baristomruk-max/BTVault)",
+          "site_cell": "[webteizle2.com](https://webteizle2.com)",
+          "domain": "webteizle2.com",
+          "version": "18",
+          "kaynak_tarih": "2026-12-31",
+          "bizim_tarih": "2026-12-31",
           "not": "",
           "secim": "aktif"
         }
@@ -2975,14 +3012,14 @@
         {
           "name": "XPrime",
           "listed": true,
-          "order": 106,
+          "order": 105,
           "source": "baristomruk-max/BTVault",
           "source_cell": "[baristomruk-max/BTVault](https://github.com/baristomruk-max/BTVault)",
           "site_cell": "—",
           "domain": "—",
           "version": "2",
-          "kaynak_tarih": "2026-12-05",
-          "bizim_tarih": "2026-12-05",
+          "kaynak_tarih": "2026-12-31",
+          "bizim_tarih": "2026-12-31",
           "not": "",
           "secim": "aktif"
         }
@@ -2994,27 +3031,27 @@
         {
           "name": "YabanciDizi",
           "listed": true,
-          "order": 107,
+          "order": 106,
           "source": "baristomruk-max/BTVault",
           "source_cell": "[baristomruk-max/BTVault](https://github.com/baristomruk-max/BTVault)",
           "site_cell": "[yabancidizi.news](https://yabancidizi.news)",
           "domain": "yabancidizi.news",
           "version": "3",
-          "kaynak_tarih": "2026-12-05",
-          "bizim_tarih": "2026-12-05",
+          "kaynak_tarih": "2026-12-31",
+          "bizim_tarih": "2026-12-31",
           "not": "",
           "secim": "aktif"
         },
         {
           "name": "YabanciDizi",
           "listed": true,
-          "order": 108,
+          "order": 107,
           "source": "lepotane/MRC-builds",
           "source_cell": "[lepotane/MRC-builds](https://github.com/lepotane/MRC-builds)",
           "site_cell": "[yabancidizi.news](https://yabancidizi.news)",
           "domain": "yabancidizi.news",
-          "version": "18",
-          "kaynak_tarih": "2026-11-15",
+          "version": "19",
+          "kaynak_tarih": "2026-12-31",
           "bizim_tarih": "2026-11-15",
           "not": "",
           "secim": "duplicate"
