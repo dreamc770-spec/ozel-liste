@@ -285,7 +285,7 @@
   {
     "url": "https://raw.githubusercontent.com/baristomruk-max/BTVault/builds/Dizilla.cs3",
     "status": 1,
-    "version": 19,
+    "version": 20,
     "name": "Dizilla",
     "internalName": "Dizilla",
     "authors": [
@@ -293,7 +293,7 @@
       "keyiflerolsun"
     ],
     "description": "Dizilla tüm yabancı dizileri ücretsiz olarak Türkçe Dublaj ve altyazılı seçenekleri ile 1080P kalite izleyebileceğiniz yeni nesil yabancı dizi izleme siteniz.",
-    "fileSize": 30921,
+    "fileSize": 36894,
     "repositoryUrl": "https://github.com/baristomruk-max/BTVault",
     "language": "tr",
     "tvTypes": [
@@ -301,7 +301,7 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=dizilla.la&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-a584230b165014e95d704d680896156098fcb8ae7b681c42bc86efecde9fce5a"
+    "fileHash": "sha256-7fd1298dc6dd1346f1664a7a67844d49e97a4e7504d33ad971c57484afddbf7b"
   },
   {
     "url": "https://raw.githubusercontent.com/baristomruk-max/BTVault/builds/DiziMag.cs3",
@@ -877,7 +877,7 @@
   {
     "url": "https://raw.githubusercontent.com/baristomruk-max/BTVault/builds/IzleAI.cs3",
     "status": 1,
-    "version": 10,
+    "version": 11,
     "name": "IzleAI",
     "internalName": "IzleAI",
     "authors": [
@@ -885,7 +885,7 @@
       "keyiflerolsun"
     ],
     "description": "1080P yabancı film izle, Türkçe dublaj ve Türkçe altyazılı film seçenekleri ile Türkiye'nin en geniş film arşivi 720pizle Full hd film izle.",
-    "fileSize": 34296,
+    "fileSize": 38116,
     "repositoryUrl": "https://github.com/baristomruk-max/BTVault",
     "language": "tr",
     "tvTypes": [
@@ -894,7 +894,7 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=selcukflix.app&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-a61b4e3878595d94eb1b2ad8560e03ac0a8f3f93f0ad4e79dbb9d693a4b69bea"
+    "fileHash": "sha256-cf3f094d8022fc03ba2279229c513152060984efdc2d29b46cb3c0fbc3dde1ea"
   },
   {
     "url": "https://raw.githubusercontent.com/baristomruk-max/BTVault/builds/JetFilmizle.cs3",

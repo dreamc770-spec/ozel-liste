@@ -151,7 +151,7 @@ Toplam satır: 44 · Aktif: 37 · Duplicate: 7.
 | 20 | DiziIzle | [Emre-Kahveci/CloudStreamHub](https://github.com/Emre-Kahveci/CloudStreamHub) | [diziizle.you](https://diziizle.you) | 10 | 2026-12-30 | 2026-12-30 | Aktif |  |
 | 21 | DiziLife | [blackhope01/cloudstream-plugins](https://github.com/blackhope01/cloudstream-plugins) | [dizi73.life](https://dizi73.life) | 2 | 2026-09-07 | 2026-09-07 | Aktif |  |
 | 22 | Dizilla | [Jung1330/StreamTest](https://github.com/Jung1330/StreamTest) | [dizilla.la](https://dizilla.la) | 5 | 2026-11-29 | 2026-11-29 | Duplicate |  |
-| 23 | Dizilla | [baristomruk-max/BTVault](https://github.com/baristomruk-max/BTVault) | [dizilla.la](https://dizilla.la) | 19 | 2026-12-31 | 2026-12-31 | Aktif |  |
+| 23 | Dizilla | [baristomruk-max/BTVault](https://github.com/baristomruk-max/BTVault) | [dizilla.la](https://dizilla.la) | 20 | 2026-12-31 | 2026-12-31 | Aktif |  |
 | 24 | Dizilla | [feroxx/Kekik-cloudstream](https://github.com/feroxx/Kekik-cloudstream) | [dizilla.now](https://dizilla.now) | 100 | 2026-12-27 | 2026-12-27 | Duplicate |  |
 | 25 | Dizilla | [lepotane/MRC-builds](https://github.com/lepotane/MRC-builds) | [dizilla.club](https://dizilla.club) | 13 | 2026-12-31 | 2026-11-19 | Duplicate |  |
 | 26 | Dizimag | [Jung1330/StreamTest](https://github.com/Jung1330/StreamTest) | [ddizimag2.icu](https://ddizimag2.icu) | 4 | 2026-11-29 | 2026-11-29 | Duplicate |  |
@@ -205,7 +205,7 @@ Toplam satır: 44 · Aktif: 37 · Duplicate: 7.
 | 74 | Hdkore | [Jung1330/StreamTest](https://github.com/Jung1330/StreamTest) | [hdkore1.com](https://hdkore1.com) | 5 | 2026-11-29 | 2026-11-29 | Aktif |  |
 | 75 | InatBox | [feroxx/Kekik-cloudstream](https://github.com/feroxx/Kekik-cloudstream) | — | 30 | 2026-12-27 | 2026-12-27 | Aktif |  |
 | 76 | InatBoxBC | [lepotane/MRC-builds](https://github.com/lepotane/MRC-builds) | — | 6 | 2026-11-19 | 2026-11-19 | Aktif |  |
-| 77 | IzleAI | [baristomruk-max/BTVault](https://github.com/baristomruk-max/BTVault) | [selcukflix.app](https://selcukflix.app) | 10 | 2026-12-31 | 2026-12-31 | Aktif |  |
+| 77 | IzleAI | [baristomruk-max/BTVault](https://github.com/baristomruk-max/BTVault) | [selcukflix.app](https://selcukflix.app) | 11 | 2026-12-31 | 2026-12-31 | Aktif |  |
 | 78 | Jetfilmizle | [Jung1330/StreamTest](https://github.com/Jung1330/StreamTest) | [jetfilmizle.app](https://jetfilmizle.app) | 5 | 2026-11-29 | 2026-11-29 | Duplicate |  |
 | 79 | JetFilmizle | [baristomruk-max/BTVault](https://github.com/baristomruk-max/BTVault) | [jetfilmizle.app](https://jetfilmizle.app) | 23 | 2026-12-31 | 2026-12-31 | Aktif |  |
 | 80 | JetFilmizle | [feroxx/Kekik-cloudstream](https://github.com/feroxx/Kekik-cloudstream) | [jetfilmizle.de](https://jetfilmizle.de) | 50 | 2026-12-27 | 2026-12-27 | Duplicate |  |
